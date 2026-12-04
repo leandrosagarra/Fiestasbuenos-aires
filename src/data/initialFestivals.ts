@@ -2,6 +2,353 @@ import { Festival } from '../types';
 
 export const INITIAL_FESTIVALS: Festival[] = [
   {
+    id: 'omelette-gigante-aniversario-pigue-saavedra',
+    name: '27º Fiesta de la Omelette Gigante y 142º Aniversario de Pigüé',
+    municipality: 'Saavedra',
+    locality: 'Pigüé (Saavedra)',
+    region: 'Sierras y Lagunas',
+    address: 'Parque Municipal Fortunato Chiapara, Pigüé, Partido de Saavedra, Buenos Aires',
+    coordinates: {
+      lat: -37.6050,
+      lng: -62.4044
+    },
+    datesText: '5 y 6 de diciembre',
+    startDate: '2026-12-05',
+    endDate: '2026-12-06',
+    schedule: 'A partir de las 11:00, en el Parque Municipal Fortunato Chiapara',
+    duration: '2 jornadas festivas y gastronómicas (5 y 6 de diciembre)',
+    month: 12,
+    category: 'Gastronomía',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organizan la Municipalidad de Saavedra y la Cofradía de la Omelette Gigante.',
+    mainImage: '/images/omelette.png',
+    gallery: [
+      '/images/omelette.png'
+    ],
+    summary: 'Sábado, a las 11:00, apertura de la Exposición Agroindustrial Comercial y a las 19:00, gran peña pigüense en el escenario mayor. Domingo, a las 11:00, desfile inaugural, celebración de la omelette gigante, bandas en vivo y cierre con Los Palmeras. Emprendedores, artesanos y propuestas gastronómicas.',
+    highlightParagraph: 'Tradicional celebración en el Parque Municipal Fortunato Chiapara de Pigüé por su 142º Aniversario: Exposición Agroindustrial, peña pigüense, desfile inaugural, preparación de la clásica omelette gigante y gran cierre con Los Palmeras.',
+    fullDescription: 'A partir de las 11:00, en el Parque Municipal Fortunato Chiapara. Sábado, a las 11:00, apertura de la Exposición Agroindustrial Comercial y a las 19:00, gran peña pigüense en el escenario mayor. Domingo, a las 11:00, desfile inaugural, celebración de la omelette gigante, bandas en vivo y cierre con Los Palmeras. Emprendedores, artesanos y propuestas gastronómicas. Organizan la Municipalidad de Saavedra y la Cofradía de la Omelette Gigante.',
+    activities: [
+      { time: 'Sábado 5 - 11:00 hs', title: 'Apertura de la Exposición Agroindustrial Comercial', description: 'Muestra comercial, stands de emprendedores, artesanos y patio gastronómico en el Parque Municipal.' },
+      { time: 'Sábado 5 - 19:00 hs', title: 'Gran Peña Pigüense', description: 'Espectáculos musicales y danza tradicional en el escenario mayor.' },
+      { time: 'Domingo 6 - 11:00 hs', title: 'Desfile Inaugural y Celebración de la Omelette Gigante', description: 'Ceremonia tradicional de la Cofradía de la Omelette Gigante con degustación gratuita para el público.' },
+      { time: 'Domingo 6 - Tarde/Noche', title: 'Bandas en Vivo y Gran Cierre con Los Palmeras', description: 'Shows musicales continuos y cierre festivo por el 142º Aniversario de Pigüé.' }
+    ],
+    contact: {
+      phone: '+54 2923 476278',
+      email: 'turismo@saavedra.gob.ar',
+      website: 'https://acortar.link/K304cm',
+      instagram: '@turismosaavedrapigue',
+      facebook: 'MunicipalidadDeSaavedra'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-del-queso-tandil-diciembre',
+    name: '8º Fiesta del Queso',
+    municipality: 'Tandil',
+    locality: 'Tandil',
+    region: 'Sierras y Lagunas',
+    address: 'Diagonal del Parque Independencia, Tandil, Buenos Aires',
+    coordinates: {
+      lat: -37.3217,
+      lng: -59.1332
+    },
+    datesText: '5 al 7 de diciembre',
+    startDate: '2026-12-05',
+    endDate: '2026-12-07',
+    schedule: 'A partir de las 12:00, en la diagonal del Parque Independencia',
+    duration: '3 jornadas queseras y familiares (5 al 7 de diciembre)',
+    month: 12,
+    category: 'Gastronomía',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza el Clúster Quesero de Tandil con el acompañamiento de la Municipalidad de Tandil.',
+    mainImage: '/images/queso-tandil.jpg',
+    gallery: [
+      '/images/queso-tandil.jpg'
+    ],
+    summary: 'A partir de las 12:00, en la diagonal del Parque Independencia. Charlas, maridajes y catas queseras, productores, emprendedores, patio gastronómico y cervecero, bandas en vivo, parque de juegos y sorteo de dos carretillas llenas de quesos y otros productos con la compra.',
+    highlightParagraph: 'Tres días junto al Clúster Quesero de Tandil en la diagonal del Parque Independencia: catas y maridajes, patio gastronómico y cervecero, bandas en vivo todo el día, parque de juegos y el clásico sorteo de dos carretillas llenas de quesos.',
+    fullDescription: 'A partir de las 12:00, en la diagonal del Parque Independencia, Tandil. Charlas, maridajes y catas queseras. Productores, emprendedores, patio gastronómico y cervecero. Bandas en vivo durante todo el día, parque de juegos y propuestas para toda la familia. Con la compra de quesos, se podrá participar del sorteo de dos carretillas llenas de quesos y otros productos. Organiza el Clúster Quesero de Tandil con el acompañamiento de la Municipalidad de Tandil.',
+    activities: [
+      { time: 'Desde las 12:00 hs', title: 'Feria de Productores Queseros y Patio Gastronómico', description: 'Venta directa de quesos artesanales, emprendedores y patio cervecero en la diagonal del Parque Independencia.' },
+      { time: 'Durante toda la jornada', title: 'Charlas, Maridajes, Catas y Bandas en Vivo', description: 'Experiencias sensoriales queseras, música en vivo y parque de juegos para toda la familia.' },
+      { time: 'Cierre de fiesta', title: 'Sorteo de Dos Carretillas Llenas de Quesos', description: 'Participación especial con la compra de quesos en los stands del Clúster Quesero de Tandil.' }
+    ],
+    contact: {
+      phone: '+54 249 4432073',
+      email: 'turismo@tandil.gov.ar',
+      website: 'https://tandil.tur.ar',
+      instagram: '@clusterqueserotandil',
+      facebook: 'ClusterQueseroTandil'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'festival-raices-provincianas-2026-escobar',
+    name: 'Festival Raíces Provincianas 2026',
+    municipality: 'Escobar',
+    locality: 'Garín (Escobar)',
+    region: 'Gran Buenos Aires y Capital',
+    address: 'Colectora Oeste y 2 de Abril, Garín, Partido de Escobar, Buenos Aires',
+    coordinates: {
+      lat: -34.4197,
+      lng: -58.7389
+    },
+    datesText: '4, 5 y 6 de septiembre',
+    startDate: '2026-09-04',
+    endDate: '2026-09-06',
+    schedule: 'A partir de las 12:00, en Colectora Oeste y 2 de Abril, Garín',
+    duration: '3 jornadas de folklore y comunidad (4, 5 y 6 de septiembre)',
+    month: 9,
+    category: 'Música',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza la Municipalidad de Escobar.',
+    mainImage: '/images/raices-provincianas.jpg',
+    gallery: [
+      '/images/raices-provincianas.jpg'
+    ],
+    summary: 'A partir de las 12:00, en Colectora Oeste y 2 de Abril, Garín. Feria de emprendedores y emprendedoras, y entidades de bien público; patio de comidas; espectáculos musicales y cierres con Juanjo Abregú (viernes), Bruno Arias (sábado) y Raly Barrionuevo (domingo). Organiza la Municipalidad de Escobar.',
+    highlightParagraph: 'Gran encuentro folklórico y comunitario en Garín con feria de emprendedores, entidades de bien público, patio de comidas y cierres de lujo junto a Juanjo Abregú, Bruno Arias y Raly Barrionuevo.',
+    fullDescription: 'A partir de las 12:00, en Colectora Oeste y 2 de Abril, Garín, Partido de Escobar. Feria de emprendedores y emprendedoras, y entidades de bien público; patio de comidas; espectáculos musicales y cierres con Juanjo Abregú (viernes), Bruno Arias (sábado) y Raly Barrionuevo (domingo). Organiza la Municipalidad de Escobar.',
+    activities: [
+      { time: 'Viernes - Desde 12:00 hs', title: 'Feria, Patio de Comidas y Cierre con Juanjo Abregú', description: 'Stands de emprendedores, entidades de bien público y show de cierre a cargo de Juanjo Abregú.' },
+      { time: 'Sábado - Desde 12:00 hs', title: 'Espectáculos Folklóricos y Cierre con Bruno Arias', description: 'Jornada gastronómica, peña popular y recital estelar de Bruno Arias.' },
+      { time: 'Domingo - Desde 12:00 hs', title: 'Gran Cierre con Raly Barrionuevo', description: 'Música popular argentina y concierto de cierre con Raly Barrionuevo en Garín.' }
+    ],
+    contact: {
+      phone: '+54 348 4430500',
+      email: 'turismo@escobar.gob.ar',
+      website: 'https://escobar.gob.ar',
+      instagram: '@escobar.municipio',
+      facebook: 'MunicipioDeEscobar'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-cerveza-inauguracion-temporada-monte-hermoso',
+    name: 'Fiesta de la Cerveza e Inauguración de la Temporada',
+    municipality: 'Monte Hermoso',
+    locality: 'Monte Hermoso',
+    region: 'Costa Atlántica',
+    address: 'Plaza Parque General San Martín, Monte Hermoso, Buenos Aires',
+    coordinates: {
+      lat: -38.9839,
+      lng: -61.2878
+    },
+    datesText: '4 al 6 de diciembre',
+    startDate: '2026-12-04',
+    endDate: '2026-12-06',
+    schedule: 'Desde el mediodía, en la plaza Parque General San Martín',
+    duration: '3 jornadas de música y cerveza artesanal (4 al 6 de diciembre)',
+    month: 12,
+    category: 'Gastronomía',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza la Municipalidad de Monte Hermoso.',
+    mainImage: '/images/cerveza-monte-hermoso.jpg',
+    gallery: [
+      '/images/cerveza-monte-hermoso.jpg'
+    ],
+    summary: 'Desde el mediodía, en la plaza Parque General San Martín de Monte Hermoso. Patio gastronómico, diferentes variedades de cerveza artesanal, DJ, música en vivo, emprendedores y artesanías para celebrar la inauguración de la temporada.',
+    highlightParagraph: 'Monte Hermoso da la bienvenida a la temporada de verano en la Plaza Parque General San Martín con múltiples variedades de cerveza, patio gastronómico, feria de emprendedores y artesanías, DJ y música en vivo.',
+    fullDescription: 'Desde el mediodía, en la plaza Parque General San Martín, Monte Hermoso. Patio gastronómico, diferentes variedades de cerveza, dj, música en vivo, emprendedores y artesanías. Organiza la Municipalidad de Monte Hermoso.',
+    activities: [
+      { time: 'Desde el mediodía', title: 'Apertura de Cervecerías, Patio Gastronómico y Feria', description: 'Variedades de cerveza artesanal, propuestas gastronómicas, emprendedores y artesanías en la Plaza Parque General San Martín.' },
+      { time: 'Atardecer y Noche', title: 'DJ Sets y Música en Vivo', description: 'Sets musicales y bandas en vivo para celebrar la inauguración de la temporada estival.' }
+    ],
+    contact: {
+      phone: '+54 2921 481123',
+      email: 'turismo@montehermoso.gov.ar',
+      website: 'https://montehermoso.gov.ar',
+      instagram: '@montehermoso.turismo',
+      facebook: 'TurismoMonteHermoso'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-regional-historia-carne-bahia-blanca',
+    name: '13º Fiesta Regional de la Historia de la Carne',
+    municipality: 'Bahía Blanca',
+    locality: 'Bahía Blanca',
+    region: 'Sierras y Lagunas',
+    address: 'Predio de la ex Lanera Argentina, Bahía Blanca, Buenos Aires',
+    coordinates: {
+      lat: -38.7320,
+      lng: -62.2560
+    },
+    datesText: '5 y 6 de diciembre',
+    startDate: '2026-12-05',
+    endDate: '2026-12-06',
+    schedule: 'A partir de las 11:00, en el predio de la ex Lanera Argentina',
+    duration: '2 jornadas de asado popular y folklore (5 y 6 de diciembre)',
+    month: 12,
+    category: 'Gastronomía',
+    isFree: true,
+    ticketInfo: 'Entrada libre al predio. Organizan Sociedad de Fomento, entidades intermedias, delegación local, Instituto Cultural y Dirección de Turismo de Bahía Blanca junto a Subsecretaría de Turismo de PBA.',
+    mainImage: '/images/asadores-villa-ventana.jpg',
+    gallery: [
+      '/images/asadores-villa-ventana.jpg',
+      '/images/asado.png'
+    ],
+    summary: 'A partir de las 11:00, en el predio de la ex Lanera Argentina. Asado popular con vaquillona al asador rodeada por costillares, feria de artesanías, espectáculos musicales, danzas y peñas folklóricas con Grupo Jaguar, Kaiser Carabela y Asuntos Pendientes.',
+    highlightParagraph: 'Gran celebración en la ex Lanera Argentina de Bahía Blanca: asado popular con vaquillona al asador rodeada por costillares, feria de artesanías, peñas folklóricas y recitales de Grupo Jaguar, Kaiser Carabela y Asuntos Pendientes.',
+    fullDescription: 'A partir de las 11:00, en el predio de la ex Lanera Argentina, Bahía Blanca. Asado popular que incluye una vaquillona al asador rodeada por costillares, feria de artesanías, espectáculos musicales, danzas y peñas folklóricas con la presentación del Grupo Jaguar, Kaiser Carabela, y Asuntos Pendientes. Organizan la Sociedad de Fomento, entidades intermedias, la delegación local, el Instituto Cultural y la Dirección de Turismo de la Municipalidad de Bahía Blanca con el acompañamiento de la Subsecretaría de Turismo de la Provincia de Buenos Aires.',
+    activities: [
+      { time: '11:00 hs', title: 'Encendido de Fuegos: Vaquillona al Asador y Costillares', description: 'Tradicional asado popular y apertura de la feria de artesanías en la ex Lanera Argentina.' },
+      { time: 'Tarde', title: 'Peñas Folklóricas y Danzas Tradicionales', description: 'Presentación de agrupaciones de danza y artistas regionales.' },
+      { time: 'Escenario Mayor', title: 'Shows de Grupo Jaguar, Kaiser Carabela y Asuntos Pendientes', description: 'Espectáculos musicales en vivo para cerrar cada jornada.' }
+    ],
+    contact: {
+      phone: '+54 291 4594007',
+      email: 'turismo@bahiablanca.gov.ar',
+      website: 'https://bahiablanca.gob.ar',
+      instagram: '@turismobahiablanca',
+      facebook: 'TurismoBahiaBlanca'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-nacional-pastel-gouin-carmen-de-areco',
+    name: '32º Fiesta Nacional del Pastel en Gouin',
+    municipality: 'Carmen de Areco',
+    locality: 'Gouin (Carmen de Areco)',
+    region: 'Pampa Húmeda y Tradición',
+    address: 'Pueblo Turístico Gouin, Partido de Carmen de Areco, Buenos Aires',
+    coordinates: {
+      lat: -34.4822,
+      lng: -59.8742
+    },
+    datesText: '5 y 6 de diciembre',
+    startDate: '2026-12-05',
+    endDate: '2026-12-06',
+    schedule: 'Desde las 11:00, en el Pueblo Turístico Gouin',
+    duration: '2 jornadas de Pueblos Turísticos (5 y 6 de diciembre)',
+    month: 12,
+    category: 'Tradición',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza la Municipalidad de Carmen de Areco (Programa Pueblos Turísticos PBA).',
+    mainImage: '/images/pastel-gouin.jpg',
+    gallery: [
+      '/images/pastel-gouin.jpg'
+    ],
+    summary: 'Sábado desde las 11:00 feria de emprendedores y 18:00 números musicales. Domingo acto principal, 12:00 desfile gaucho, 13:30 campo de doma, 18:00 escenario, concurso de pasteleras y pasteleros, productores y artesanías en el Pueblo Turístico Gouin.',
+    highlightParagraph: 'En el Pueblo Turístico de Gouin (Carmen de Areco): tradicional concurso de pasteleras y pasteleros, puestos de productores, feria de emprendedores y artesanías, desfile de agrupaciones gauchas, campo de doma y música en vivo.',
+    fullDescription: 'Desde las 11:00, en el Pueblo Turístico Gouin, Partido de Carmen de Areco. Sábado, desde las 11 horas, feria de emprendedores; a las 18:00, números musicales. Domingo por la mañana, acto principal; a las 12:00, desfile de instituciones y agrupaciones gauchas por las calles del pueblo; a las 13:30, actividad en el campo de doma; y a las 18:00, espectáculos en el escenario. Concurso de pasteleras y pasteleros, puestos de productores y feria de artesanías. Organiza la Municipalidad de Carmen de Areco. Gouin pertenece al programa Pueblos Turísticos de la Subsecretaría de Turismo de PBA.',
+    activities: [
+      { time: 'Sábado 5 - 11:00 y 18:00 hs', title: 'Feria de Emprendedores y Números Musicales', description: 'Puestos de pastelitos artesanales, productores, feria de artesanías y escenario musical.' },
+      { time: 'Domingo 6 - Mañana y 12:00 hs', title: 'Acto Principal y Desfile de Agrupaciones Gauchas', description: 'Ceremonia oficial y tradicional desfile criollo por las calles del Pueblo Turístico Gouin.' },
+      { time: 'Domingo 6 - 13:30 hs', title: 'Actividad en el Campo de Doma y Concurso Pastelero', description: 'Destrezas criollas y el certamen de pasteleras y pasteleros de la fiesta.' },
+      { time: 'Domingo 6 - 18:00 hs', title: 'Espectáculos en el Escenario Mayor', description: 'Cierre musical y folklórico de la 32ª edición.' }
+    ],
+    contact: {
+      phone: '+54 2273 442423',
+      email: 'turismo@carmendeareco.gob.ar',
+      website: 'https://carmendeareco.gob.ar',
+      instagram: '@turismocarmendeareco',
+      facebook: 'MunicipalidadCarmenDeAreco'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'concurso-corvina-mayor-peso-tres-arroyos',
+    name: '11º Concurso a la Corvina de Mayor Peso',
+    municipality: 'Tres Arroyos',
+    locality: 'Claromecó (Tres Arroyos)',
+    region: 'Costa Atlántica',
+    address: 'Desde el faro al cuarto salto, Claromecó, Partido de Tres Arroyos, Buenos Aires',
+    coordinates: {
+      lat: -38.8569,
+      lng: -60.0753
+    },
+    datesText: '6 de diciembre',
+    startDate: '2026-12-06',
+    endDate: '2026-12-06',
+    schedule: 'De 10:00 a 16:00, desde el faro al cuarto salto',
+    duration: '1 jornada de pesca deportiva costera (Domingo 6 de diciembre)',
+    month: 12,
+    category: 'Deporte',
+    isFree: false,
+    ticketInfo: 'Inscripción arancelada para participantes. Más de $70 millones en premios. Organiza el Club de Pesca de Claromecó junto a la Municipalidad de Tres Arroyos.',
+    mainImage: '/images/corvina.jpg',
+    gallery: [
+      '/images/corvina.jpg',
+      '/images/corvina-negra.jpg'
+    ],
+    summary: 'De 10:00 a 16:00, desde el faro al cuarto salto en las playas de Claromecó. Más de 70 millones de pesos en premios, con 30 millones para el primer puesto y cinco sorteos de un millón de pesos entre todos los inscriptos y categorías especiales.',
+    highlightParagraph: 'Clásico certamen pesquero en las playas de Claromecó (Tres Arroyos) con más de $70 millones en premios, $30 millones al primer puesto y cinco sorteos de $1 millón entre todos los participantes.',
+    fullDescription: 'De 10:00 a 16:00, desde el faro al cuarto salto, Claromecó, Partido de Tres Arroyos. Más de 70 millones en premios; 30 millones para el primer puesto y cinco sorteos de un millón de pesos entre todos los inscriptos y categorías especiales. Organiza el Club de Pesca de Claromecó con el acompañamiento de la Municipalidad de Tres Arroyos.',
+    activities: [
+      { time: '10:00 hs', title: 'Inicio del Concurso de Pesca Costera', description: 'Bajada de cañas en la cancha de pesca desde el faro hasta el cuarto salto en Claromecó.' },
+      { time: '16:00 hs', title: 'Cierre de Pesca y Pesaje Oficial', description: 'Fiscalización de piezas capturadas y definición del ranking de mayor peso.' },
+      { time: '17:30 hs', title: 'Entrega de Premios y Sorteos Especiales', description: 'Premio mayor de $30 millones, categorías especiales y cinco sorteos de $1 millón entre todos los inscriptos.' }
+    ],
+    contact: {
+      phone: '+54 2983 431555',
+      email: 'turismo@tresarroyos.gov.ar',
+      website: 'https://tresarroyos.gov.ar',
+      instagram: '@clubdepescaclaromeco',
+      facebook: 'ClubDePescaClaromeco'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-regional-cordero-asador-pilero-pila',
+    name: '5º Fiesta Regional del Cordero al Asador Pilero',
+    municipality: 'Pila',
+    locality: 'Pila',
+    region: 'Pampa Húmeda y Tradición',
+    address: 'Plaza General San Martín, Pila, Buenos Aires',
+    coordinates: {
+      lat: -36.0017,
+      lng: -58.1419
+    },
+    datesText: '6 de diciembre',
+    startDate: '2026-12-06',
+    endDate: '2026-12-06',
+    schedule: 'Desde el mediodía, en la Plaza General San Martín',
+    duration: '1 jornada aniversario y criolla (Domingo 6 de diciembre)',
+    month: 12,
+    category: 'Gastronomía',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza la Municipalidad de Pila.',
+    mainImage: '/images/cordero.jpg',
+    gallery: [
+      '/images/cordero.jpg'
+    ],
+    summary: 'Desde el mediodía en la Plaza General San Martín, en el marco del 187º aniversario del partido de Pila. Concurso del Mejor Cordero al Asador con importantes premios en efectivo ($500.000 al 1º puesto), desfile criollo y espectáculos musicales.',
+    highlightParagraph: 'En el 187º aniversario de Pila: Concurso del Mejor Cordero al Asador en Plaza General San Martín ($500.000 al ganador), desfile criollo tradicional y espectáculos musicales en vivo.',
+    fullDescription: 'Desde el mediodía; en la Plaza General San Martín de Pila. En el marco del 187º aniversario del partido de Pila. Concurso del Mejor Cordero al Asador, con $500.000 para el primer puesto, $400 mil para el segundo, $350 mil para el tercero, y mención especial de $120 mil; desfile criollo y espectáculos musicales. Organiza la Municipalidad de Pila.',
+    activities: [
+      { time: 'Desde el mediodía', title: 'Concurso del Mejor Cordero al Asador', description: 'Asadores en competencia en Plaza General San Martín por $500.000 (1º), $400.000 (2º), $350.000 (3º) y mención de $120.000.' },
+      { time: 'Tarde', title: 'Desfile Criollo por el 187º Aniversario de Pila', description: 'Pasada de agrupaciones tradicionalistas e instituciones de la comunidad.' },
+      { time: 'Tarde / Noche', title: 'Espectáculos Musicales en Vivo', description: 'Shows musicales y premiación de los mejores asadores.' }
+    ],
+    contact: {
+      phone: '+54 2242 498104',
+      email: 'turismo@pila.gob.ar',
+      website: 'https://pila.gob.ar',
+      instagram: '@munipila',
+      facebook: 'MunicipalidadDePila'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
     id: 'aniversario-la-plata-festival-jazz',
     name: '144º Aniversario de La Plata y Festival del Jazz La Plata Capital',
     municipality: 'La Plata',
@@ -43,7 +390,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-de-la-milanesa-azul',
@@ -86,7 +433,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'aniversario-250-magdalena',
@@ -130,7 +477,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-provincial-avicultura-mar-chiquita',
@@ -173,7 +520,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-provincial-asado-con-cuero-bolivar',
@@ -217,7 +564,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-provincial-galleta-rafael-obligado-rojas',
@@ -261,7 +608,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-de-la-bondiola-y-la-tradicion-general-belgrano',
@@ -304,7 +651,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-regional-del-cordero-arboledas-daireaux',
@@ -346,7 +693,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-de-la-empanada-gardey-tandil',
@@ -388,7 +735,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-del-fiambre-casero-junin',

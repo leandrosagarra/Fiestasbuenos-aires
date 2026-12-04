@@ -6,8 +6,8 @@ import { Festival } from '../types';
 
 export const MonthlyCalendar: React.FC = () => {
   const { festivals, setSelectedFestival } = useFestivals();
-  // Default to October (Month 10)
-  const [selectedMonth, setSelectedMonth] = useState<number>(10);
+  // Default to November (Month 11) where recent previous weeks' festivals reside
+  const [selectedMonth, setSelectedMonth] = useState<number>(11);
   const [selectedDay, setSelectedDay] = useState<number | null>(null);
 
   // Filter festivals for this month
@@ -72,6 +72,7 @@ export const MonthlyCalendar: React.FC = () => {
   const sepCount = festivals.filter((f) => f.month === 9).length;
   const octCount = festivals.filter((f) => f.month === 10).length;
   const novCount = festivals.filter((f) => f.month === 11).length;
+  const decCount = festivals.filter((f) => f.month === 12).length;
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
@@ -123,6 +124,16 @@ export const MonthlyCalendar: React.FC = () => {
               }`}
             >
               Noviembre ({novCount})
+            </button>
+            <button
+              onClick={() => { setSelectedMonth(12); setSelectedDay(null); }}
+              className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-colors cursor-pointer ${
+                selectedMonth === 12
+                  ? 'bg-sky-700 text-white shadow-2xs'
+                  : 'text-stone-700 hover:bg-white'
+              }`}
+            >
+              Diciembre ({decCount})
             </button>
           </div>
 

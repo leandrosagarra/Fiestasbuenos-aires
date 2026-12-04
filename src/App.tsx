@@ -78,7 +78,7 @@ const MainContent: React.FC = () => {
                     <Calendar className="w-5 h-5" />
                   </div>
                   <p className="text-xs sm:text-sm text-stone-700">
-                    <strong className="font-semibold text-stone-900">¿Buscás las fiestas de semanas anteriores?</strong> Las celebraciones previas (Fiesta del Fiambre Casero en Junín, Cordero Costero en Mar Chiquita, Corvina Rubia en Mar de Ajó, Tandilia, Expo Cañuelas y Fiesta del Dulce de Leche, Fiesta de la Masa en Villa Maza, Expo Alfajor en Ranchos, Festival de Cine en Mar del Plata, etc.) siguen disponibles en el calendario mensual.
+                    <strong className="font-semibold text-stone-900">¿Buscás las fiestas de semanas anteriores?</strong> Las celebraciones previas (144º Aniversario y Festival del Jazz de La Plata, Fiesta de la Milanesa en Azul, 250º Aniversario de Magdalena, Fiesta de la Avicultura en General Pirán, Asado con Cuero en Bolívar, Galleta en Rafael Obligado, Bondiola en General Belgrano, Cordero en Arboledas, Empanada en Gardey, etc.) siguen disponibles en el calendario mensual.
                   </p>
                 </div>
                 <button
