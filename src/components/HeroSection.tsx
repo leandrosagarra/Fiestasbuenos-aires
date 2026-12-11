@@ -14,13 +14,18 @@ export const HeroSection: React.FC = () => {
   };
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-[#f3ece0] via-[#f9f6ef] to-[#faf8f5] text-stone-850 pt-8 pb-10 sm:pt-12 sm:pb-14 px-4 sm:px-6 lg:px-8 border-b border-[#e5ded0]">
-      {/* Gentle background washes - friendly sand & celestial blue */}
-      <div className="absolute top-0 right-1/4 w-96 h-96 bg-sky-200/30 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 left-10 w-80 h-80 bg-amber-200/30 rounded-full blur-3xl pointer-events-none" />
-      
-      {/* Subtle delicate grain texture */}
-      <div className="absolute inset-0 opacity-[0.025] bg-[radial-gradient(#78716c_1px,transparent_1px)] [background-size:20px_20px] pointer-events-none" />
+    <section className="relative overflow-hidden bg-[#f9f6ef] text-stone-850 pt-8 pb-10 sm:pt-12 sm:pb-14 px-4 sm:px-6 lg:px-8 border-b border-[#e5ded0]">
+      {/* Hero Background Image */}
+      <div className="absolute inset-0 pointer-events-none select-none">
+        <img
+          src="/assets/aistudio/fondofiestas1_c453d48d.png"
+          alt="Paisajes y símbolos de la provincia de Buenos Aires"
+          referrerPolicy="no-referrer"
+          className="w-full h-full object-cover object-center"
+        />
+        {/* Soft translucent wash so the panoramic artwork shows through vividly while keeping black typography crisp */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#faf8f5]/55 via-[#faf8f5]/40 to-[#faf8f5]/75" />
+      </div>
 
       <div className="max-w-4xl mx-auto relative z-10 text-center">
         {/* Brand Logo Emblem */}
@@ -35,7 +40,7 @@ export const HeroSection: React.FC = () => {
         </div>
 
         {/* Eyebrow badge */}
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-sky-50 border border-sky-200 text-sky-800 text-[11px] sm:text-xs font-semibold uppercase tracking-wider mb-3 sm:mb-5 shadow-2xs">
+        <div className="inline-flex items-center gap-1.5 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-white/90 backdrop-blur-xs border border-sky-200 text-sky-800 text-[11px] sm:text-xs font-semibold uppercase tracking-wider mb-3 sm:mb-5 shadow-xs">
           <Sparkles className="w-3.5 h-3.5 text-sky-600 shrink-0" />
           <span>Guía Cultural & Turismo Bonaerense</span>
         </div>
@@ -43,7 +48,7 @@ export const HeroSection: React.FC = () => {
         {/* Main Title - en una sola línea para web y celular, todo en negrita sin subrayado y TODO EN COLOR NEGRO */}
         <div className="w-full flex justify-center items-center overflow-x-hidden px-1">
           <h1 
-            className="font-black tracking-tight whitespace-nowrap leading-tight text-center select-none text-black"
+            className="font-black tracking-tight whitespace-nowrap leading-tight text-center select-none text-black drop-shadow-[0_1px_10px_rgba(255,255,255,0.95)]"
             style={{ 
               fontSize: 'clamp(0.85rem, 4.15vw, 2.75rem)',
               fontFamily: "'Outfit', 'Plus Jakarta Sans', sans-serif",
@@ -55,7 +60,7 @@ export const HeroSection: React.FC = () => {
         </div>
 
         {/* Subtitle / presentation */}
-        <p className="mt-3 sm:mt-5 text-sm sm:text-base md:text-lg text-stone-600 max-w-2xl mx-auto leading-relaxed font-normal px-2">
+        <p className="mt-3 sm:mt-5 text-sm sm:text-base md:text-lg text-stone-900 font-medium max-w-2xl mx-auto leading-relaxed px-4 py-2 rounded-2xl bg-white/65 backdrop-blur-xs shadow-2xs">
           Descubrí la riqueza viva de nuestras comunidades: celebraciones gastronómicas, destrezas criollas, festivales musicales, ferias productivas y carnavales en cada rincón de los municipios bonaerenses.
         </p>
 
