@@ -237,9 +237,9 @@ export const INITIAL_FESTIVALS: Festival[] = [
     category: 'Turismo',
     isFree: true,
     ticketInfo: 'Organiza el Aeroclub Santa Teresita con el acompañamiento del Municipio de La Costa.',
-    mainImage: '/images/la-costa-vuela.jpg',
+    mainImage: '/images/vuela.jpg',
     gallery: [
-      '/images/la-costa-vuela.jpg'
+      '/images/vuela.jpg'
     ],
     summary: 'De 12:00 a 20:00 en el Aeroclub Santa Teresita (Ruta 11, km 325). Acrobacias aéreas, globos aerostáticos, paracaidismo, vuelos de bautismo, exhibición de autos clásicos, gastronomía y actividades infantiles para disfrutar en familia.',
     highlightParagraph: 'Espectacular encuentro aéreo en el Aeroclub Santa Teresita: acrobacias aéreas, globos aerostáticos, saltos de paracaidismo, vuelos de bautismo, autos clásicos en tierra, patio gastronómico y juegos infantiles.',
@@ -261,7 +261,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
   },
   {
     id: 'fiesta-nacional-del-pan-dulce-avellaneda',
-    name: 'Fiesta Nacional del Pan Dulce Avellaneda',
+    name: 'Fiesta Nacional del Pan Dulce',
     municipality: 'Avellaneda',
     locality: 'Avellaneda',
     region: 'Gran Buenos Aires y Capital',
@@ -279,9 +279,9 @@ export const INITIAL_FESTIVALS: Festival[] = [
     category: 'Gastronomía',
     isFree: true,
     ticketInfo: 'Entrada libre y gratuita. Organiza la Municipalidad de Avellaneda.',
-    mainImage: '/images/pan-dulce-avellaneda.jpg',
+    mainImage: '/images/pan-dulce.jpg',
     gallery: [
-      '/images/pan-dulce-avellaneda.jpg'
+      '/images/pan-dulce.jpg'
     ],
     summary: 'Desde las 12:00 en Parque La Estación (Güemes 700). Más de 80 expositores compiten por el Mejor Pan Dulce con shows de Candu Dominguez, G Sony y Los Agueros. Además, hasta el 23 de diciembre se realiza "Navidad en Avellaneda" con Paseo de las Luces y rincón navideño.',
     highlightParagraph: 'Más de 80 panaderías, pastelerías y emprendedores compitiendo por el Mejor Pan Dulce en Parque La Estación, recitales de Candu Dominguez, G Sony y Los Agueros, y el Paseo de las Luces de Navidad en Avellaneda.',
@@ -322,10 +322,9 @@ export const INITIAL_FESTIVALS: Festival[] = [
     category: 'Gastronomía',
     isFree: false,
     ticketInfo: 'Valor de la tarjeta: $40.000 para adultos y $15.000 para menores de 12 años (concurrir con cubiertos completos). Organiza CEPT Nº 37 con la Municipalidad de Las Flores.',
-    mainImage: '/images/cordero.jpg',
+    mainImage: '/images/cordero-deshuesado.jpg',
     gallery: [
-      '/images/cordero.jpg',
-      '/images/asado.png'
+      '/images/cordero-deshuesado.jpg'
     ],
     summary: 'A partir de las 11:00 en el paraje Rosas, Las Flores. Almuerzo de campo con cordero deshuesado asado como plato principal, sobremesa folclórica, paseo de emprendimientos y baile de cierre. Tarjeta: $40.000 adultos / $15.000 menores de 12 años.',
     highlightParagraph: 'Clásico almuerzo de campo en el paraje Rosas (Las Flores) organizado por el CEPT Nº 37: cordero deshuesado asado, sobremesa folclórica, paseo de emprendedores y baile popular de cierre.',
