@@ -136,7 +136,6 @@ export const AdminPanel: React.FC = () => {
   const [whatsapp, setWhatsapp] = useState('');
 
   // Flags
-  const [isMustSee, setIsMustSee] = useState(false);
   const [isUpcoming, setIsUpcoming] = useState(false);
 
   // Suggested curated bonaerense images for quick selection
@@ -180,7 +179,6 @@ export const AdminPanel: React.FC = () => {
       setInstagram(adminEditingFestival.contact?.instagram || '');
       setFacebook(adminEditingFestival.contact?.facebook || '');
       setWhatsapp(adminEditingFestival.contact?.whatsapp || '');
-      setIsMustSee(adminEditingFestival.isMustSee || false);
       setIsUpcoming(adminEditingFestival.isUpcoming || false);
       setActiveTab('form');
     } else {
@@ -219,7 +217,6 @@ export const AdminPanel: React.FC = () => {
     setInstagram('');
     setFacebook('');
     setWhatsapp('');
-    setIsMustSee(false);
     setIsUpcoming(false);
   };
 
@@ -286,7 +283,7 @@ export const AdminPanel: React.FC = () => {
         facebook: facebook.trim() || undefined,
         whatsapp: whatsapp.trim() || undefined,
       },
-      isMustSee,
+      isMustSee: false,
       isUpcoming,
     };
 
@@ -1017,18 +1014,8 @@ export const AdminPanel: React.FC = () => {
                 </div>
               </div>
 
-              {/* Destaques (Imperdible / Próxima) */}
+              {/* Destaque (Próxima) */}
               <div className="flex flex-wrap gap-4 pt-2">
-                <label className="inline-flex items-center gap-2 text-xs font-bold text-stone-800 cursor-pointer">
-                  <input
-                    type="checkbox"
-                    checked={isMustSee}
-                    onChange={(e) => setIsMustSee(e.target.checked)}
-                    className="w-4 h-4 text-amber-600 rounded"
-                  />
-                  <span>Destacar en sección "Fiestas Imperdibles"</span>
-                </label>
-
                 <label className="inline-flex items-center gap-2 text-xs font-bold text-stone-800 cursor-pointer">
                   <input
                     type="checkbox"

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Calendar as CalendarIcon, ChevronLeft, ChevronRight, MapPin, Tag, ArrowRight, Clock, Star } from 'lucide-react';
+import { Calendar as CalendarIcon, ChevronLeft, ChevronRight, MapPin, Tag, ArrowRight, Clock } from 'lucide-react';
 import { useFestivals } from '../context/FestivalContext';
 import { MONTH_NAMES } from '../data/initialFestivals';
 import { Festival } from '../types';
@@ -272,11 +272,6 @@ export const MonthlyCalendar: React.FC = () => {
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform"
                   />
-                  {fest.isMustSee && (
-                    <div className="absolute top-1 left-1 p-1 rounded-md bg-amber-400 text-stone-950">
-                      <Star className="w-3 h-3 fill-stone-950" />
-                    </div>
-                  )}
                 </div>
 
                 <div className="flex-1 min-w-0 flex flex-col justify-between">

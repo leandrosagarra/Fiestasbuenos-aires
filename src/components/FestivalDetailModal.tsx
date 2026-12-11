@@ -18,8 +18,7 @@ import {
   ChevronLeft, 
   ChevronRight,
   Sparkles,
-  ExternalLink,
-  Flame
+  ExternalLink
 } from 'lucide-react';
 import { useFestivals } from '../context/FestivalContext';
 import { Festival } from '../types';
@@ -147,12 +146,6 @@ export const FestivalDetailModal: React.FC = () => {
               <Ticket className="w-3.5 h-3.5" />
               {selectedFestival.isFree ? 'Entrada Libre y Gratuita' : 'Con Entrada'}
             </span>
-            {selectedFestival.isMustSee && (
-              <span className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold bg-amber-400 text-stone-950 shadow-md">
-                <Flame className="w-3.5 h-3.5 fill-stone-950" />
-                Fiesta Imperdible
-              </span>
-            )}
           </div>
 
           {/* Gallery navigation thumbnails */}

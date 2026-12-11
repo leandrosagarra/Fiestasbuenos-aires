@@ -1,5 +1,5 @@
 import React from 'react';
-import { Calendar, MapPin, ArrowRight, Tag, Ticket, Star } from 'lucide-react';
+import { Calendar, MapPin, ArrowRight, Tag, Ticket } from 'lucide-react';
 import { Festival } from '../types';
 import { useFestivals } from '../context/FestivalContext';
 
@@ -56,14 +56,6 @@ export const FestivalCard: React.FC<FestivalCardProps> = ({ festival, isLarge = 
             {festival.isFree ? 'Gratis' : 'Con entrada'}
           </span>
         </div>
-
-        {/* Must-see badge if applicable */}
-        {festival.isMustSee && (
-          <div className="absolute bottom-3 left-3 inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-amber-400 text-stone-950 uppercase tracking-wider shadow-xs">
-            <Star className="w-3 h-3 fill-stone-950" />
-            Fiesta Imperdible
-          </div>
-        )}
 
         {/* Location chip on image bottom-right */}
         <div className="absolute bottom-3 right-3 text-xs text-white font-medium bg-black/60 backdrop-blur-sm px-2.5 py-1 rounded-lg flex items-center gap-1">

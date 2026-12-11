@@ -41,7 +41,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@cervecerosdeberisso',
       facebook: 'MunicipalidadDeBerisso'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: true
   },
@@ -84,7 +84,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@muninuevedejulio',
       facebook: 'MunicipalidadDeNueveDeJulio'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: true
   },
@@ -127,7 +127,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismomercedes',
       facebook: 'TurismoMercedesBA'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: true
   },
@@ -170,9 +170,9 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@municipiodemoron',
       facebook: 'MunicipioDeMoron'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'autos-clasicos-autodromo-pigue-saavedra',
@@ -213,7 +213,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismosaavedrapigue',
       facebook: 'MunicipalidadDeSaavedra'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: true
   },
@@ -255,7 +255,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@aeroclubsantateresita',
       facebook: 'TurismoLaCosta'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: true
   },
@@ -298,7 +298,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@muniavellaneda',
       facebook: 'MunicipalidadDeAvellaneda'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: true
   },
@@ -342,7 +342,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismolasflores',
       facebook: 'TurismoLasFlores'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: true
   },
@@ -385,7 +385,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@munisuipacha',
       facebook: 'MunicipalidadDeSuipacha'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: true
   },
@@ -429,7 +429,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@munialberti',
       facebook: 'MunicipalidadDeAlberti'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: true
   },
@@ -473,7 +473,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismosaavedrapigue',
       facebook: 'MunicipalidadDeSaavedra'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -516,7 +516,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@clusterqueserotandil',
       facebook: 'ClusterQueseroTandil'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -559,7 +559,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@escobar.municipio',
       facebook: 'MunicipioDeEscobar'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -601,7 +601,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@montehermoso.turismo',
       facebook: 'TurismoMonteHermoso'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -645,7 +645,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismobahiablanca',
       facebook: 'TurismoBahiaBlanca'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -689,7 +689,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismocarmendeareco',
       facebook: 'MunicipalidadCarmenDeAreco'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -733,7 +733,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@clubdepescaclaromeco',
       facebook: 'ClubDePescaClaromeco'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -776,7 +776,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@munipila',
       facebook: 'MunicipalidadDePila'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -820,7 +820,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@laplataciudad',
       facebook: 'MunicipalidadDeLaPlata'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -863,7 +863,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismoazul',
       facebook: 'TurismoAzul'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -907,7 +907,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@munimagdalena',
       facebook: 'MunicipalidadDeMagdalena'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -950,7 +950,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismomarchiquita',
       facebook: 'TurismoMarChiquita'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -994,7 +994,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@bolivarturismo',
       facebook: 'MunicipalidadDeBolivar'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1038,7 +1038,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@munirojas',
       facebook: 'MunicipalidadDeRojas'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1081,7 +1081,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismogbelgrano',
       facebook: 'TurismoGeneralBelgrano'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1123,7 +1123,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@munidaireaux',
       facebook: 'MunicipalidadDeDaireaux'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1165,7 +1165,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismotandil',
       facebook: 'TurismoTandil'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1209,7 +1209,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismojunin',
       facebook: 'TurismoJuninBA'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1252,7 +1252,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismomarchiquita',
       facebook: 'TurismoMarChiquita'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1296,7 +1296,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismolacosta',
       facebook: 'TurismoLaCosta'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1339,7 +1339,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@tandilia.oficial',
       facebook: 'AsociacionAtletismoTandil'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1382,7 +1382,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@municanuelas',
       facebook: 'MunicipalidadDeCanuelas'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1425,7 +1425,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@turismo_adolfoalsina',
       facebook: 'MunicipalidadAdolfoAlsina'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1468,7 +1468,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@munigralpaz',
       facebook: 'MunicipalidadDeGeneralPaz'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1511,7 +1511,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@mardelplataff',
       facebook: 'mardelplatafilmfest'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1555,7 +1555,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@festivalchacinar',
       facebook: 'FestivalChacinarTandil'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1599,7 +1599,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@laplata.ciudad',
       facebook: 'MuniLaPlata'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1643,7 +1643,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@fiestadelpancarhue',
       facebook: 'FiestaDelPanCarhue'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1686,7 +1686,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@amarycampo',
       facebook: 'FiestaComidaAlDiscoPehuenCo'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1729,7 +1729,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@varelamunicipio',
       facebook: 'VarelaMunicipio'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1773,7 +1773,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@olavarria.va',
       facebook: 'MunicipioOlavarria'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1817,7 +1817,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@fiestanacionaldelpostre',
       facebook: 'FiestaNacionalDelPostreBalcarce'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1860,7 +1860,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@magdalenaturismo',
       facebook: 'MunicipalidadDeMagdalena'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1904,7 +1904,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@municipiopuan',
       facebook: 'MunicipioDePuan'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
@@ -1948,7 +1948,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
       instagram: '@dorregoturismo',
       facebook: 'MunicipalidadDeCoronelDorrego'
     },
-    isMustSee: true,
+    isMustSee: false,
     isUpcoming: true,
     isFeatured: false
   },
