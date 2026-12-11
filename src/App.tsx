@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { FestivalProvider, useFestivals } from './context/FestivalContext';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
@@ -8,14 +8,26 @@ import { MonthlyCalendar } from './components/MonthlyCalendar';
 import { InteractiveMap } from './components/InteractiveMap';
 import { AdminPanel } from './components/AdminPanel';
 import { Footer } from './components/Footer';
-import { Compass, Sparkles, Frown, RotateCcw, Calendar, ArrowRight } from 'lucide-react';
+import { PWAInstallBanner, PWAInstallModal } from './components/PWAInstallUI';
+import { usePWAInstall } from './hooks/usePWAInstall';
+import { Sparkles, Frown, RotateCcw, Calendar, ArrowRight } from 'lucide-react';
 
 const MainContent: React.FC = () => {
-  const { activeView, filteredFestivals, resetFilters, festivals, setActiveView } = useFestivals();
+  const { activeView, filteredFestivals, resetFilters, setActiveView } = useFestivals();
+  const { isInstallable, isInstalled, isBannerDismissed, dismissBanner, install } = usePWAInstall();
+  const [isInstallModalOpen, setIsInstallModalOpen] = useState(false);
+
+  const handleCloseInstallModal = () => {
+    setIsInstallModalOpen(false);
+    dismissBanner();
+  };
 
   return (
     <div className="min-h-screen flex flex-col bg-[#faf8f5] font-sans text-stone-900">
-      <Navbar />
+      <Navbar
+        onOpenInstall={() => setIsInstallModalOpen(true)}
+        isInstalled={isInstalled}
+      />
 
       <main className="flex-1">
         {activeView === 'home' && (
@@ -105,6 +117,23 @@ const MainContent: React.FC = () => {
 
       {/* Panel Interno de Administración */}
       <AdminPanel />
+
+      {/* Aviso e instructivo de instalación como Web App */}
+      <PWAInstallBanner
+        isInstalled={isInstalled}
+        isInstallable={isInstallable}
+        isBannerDismissed={isBannerDismissed}
+        onDismiss={dismissBanner}
+        onOpenGuide={() => setIsInstallModalOpen(true)}
+        onNativeInstall={install}
+      />
+
+      <PWAInstallModal
+        isOpen={isInstallModalOpen}
+        onClose={handleCloseInstallModal}
+        isInstallable={isInstallable}
+        onNativeInstall={install}
+      />
 
       {/* Footer Bonaerense */}
       <Footer />

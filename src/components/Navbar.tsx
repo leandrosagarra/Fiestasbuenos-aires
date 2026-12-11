@@ -3,21 +3,23 @@ import {
   Compass, 
   Calendar, 
   MapPin, 
-  Sparkles, 
-  Settings, 
   Lock,
   Menu, 
-  X 
+  X,
+  Download
 } from 'lucide-react';
 import { useFestivals } from '../context/FestivalContext';
 
-export const Navbar: React.FC = () => {
+interface NavbarProps {
+  onOpenInstall?: () => void;
+  isInstalled?: boolean;
+}
+
+export const Navbar: React.FC<NavbarProps> = ({ onOpenInstall, isInstalled = false }) => {
   const { 
     activeView, 
     setActiveView, 
-    setIsAdminOpen, 
-    filters,
-    setFilters
+    setIsAdminOpen
   } = useFestivals();
   
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -56,7 +58,7 @@ export const Navbar: React.FC = () => {
                 </span>
               </div>
               <h1 
-                className="text-xs min-[360px]:text-sm sm:text-base md:text-lg font-black tracking-tight text-black leading-tight whitespace-nowrap truncate max-w-[200px] min-[360px]:max-w-[240px] sm:max-w-none"
+                className="text-xs min-[360px]:text-sm sm:text-base md:text-lg font-black tracking-tight text-black leading-tight whitespace-nowrap truncate max-w-[180px] min-[360px]:max-w-[210px] sm:max-w-none"
                 style={{ fontFamily: "'Outfit', 'Plus Jakarta Sans', sans-serif", color: '#000000' }}
               >
                 Fiestas de la provincia de Buenos Aires
@@ -106,8 +108,21 @@ export const Navbar: React.FC = () => {
             </button>
           </nav>
 
-          {/* Actions: Admin Panel */}
-          <div className="hidden sm:flex items-center gap-2.5">
+          {/* Actions: Install App + Admin Panel */}
+          <div className="hidden sm:flex items-center gap-2">
+            {!isInstalled && onOpenInstall && (
+              <button
+                id="header-install-app-button"
+                type="button"
+                onClick={onOpenInstall}
+                className="px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-sky-700 hover:bg-sky-800 transition-all flex items-center gap-1.5 shadow-2xs active:scale-95 cursor-pointer"
+                title="Descargar como Web App en tu celular"
+              >
+                <Download className="w-3.5 h-3.5" />
+                <span>Instalar App</span>
+              </button>
+            )}
+
             <button
               id="header-admin-button"
               onClick={() => setIsAdminOpen(true)}
@@ -119,8 +134,21 @@ export const Navbar: React.FC = () => {
             </button>
           </div>
 
-          {/* Mobile hamburger toggle */}
-          <div className="flex sm:hidden items-center gap-2">
+          {/* Mobile quick install + hamburger toggle */}
+          <div className="flex sm:hidden items-center gap-1.5">
+            {!isInstalled && onOpenInstall && (
+              <button
+                id="mobile-header-install-app-button"
+                type="button"
+                onClick={onOpenInstall}
+                className="px-2.5 py-1.5 rounded-xl text-[11px] font-bold text-white bg-sky-700 hover:bg-sky-800 transition-all flex items-center gap-1 shadow-2xs active:scale-95 cursor-pointer"
+                aria-label="Instalar App"
+              >
+                <Download className="w-3.5 h-3.5" />
+                <span>App</span>
+              </button>
+            )}
+
             <button
               id="mobile-menu-toggle-btn"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -166,6 +194,20 @@ export const Navbar: React.FC = () => {
             <MapPin className="w-4 h-4 text-emerald-600" />
             <span>Mapa Provincial con Google Maps</span>
           </button>
+
+          {!isInstalled && onOpenInstall && (
+            <button
+              type="button"
+              onClick={() => {
+                setMobileMenuOpen(false);
+                onOpenInstall();
+              }}
+              className="w-full py-2.5 px-3 rounded-xl text-xs font-bold text-white bg-sky-700 hover:bg-sky-800 flex items-center justify-center gap-2 shadow-2xs"
+            >
+              <Download className="w-3.5 h-3.5" />
+              <span>Descargar como Web App</span>
+            </button>
+          )}
 
           <div className="pt-3 border-t border-stone-200">
             <button
