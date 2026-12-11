@@ -2,6 +2,438 @@ import { Festival } from '../types';
 
 export const INITIAL_FESTIVALS: Festival[] = [
   {
+    id: 'fiesta-de-la-cerveza-2026-berisso',
+    name: '12º Fiesta de la Cerveza 2026',
+    municipality: 'Berisso',
+    locality: 'Berisso',
+    region: 'Gran Buenos Aires y Capital',
+    address: 'Parque Cívico, av. Montevideo y calle 10, Berisso, Buenos Aires',
+    coordinates: {
+      lat: -34.8717,
+      lng: -57.8842
+    },
+    datesText: '11 al 13 de diciembre',
+    startDate: '2026-12-11',
+    endDate: '2026-12-13',
+    schedule: 'Viernes 11, a las 17:30; sábado 12, a las 16:00; y domingo 13, a las 14:00, en el Parque Cívico',
+    duration: '3 jornadas cerveceras y musicales (11 al 13 de diciembre)',
+    month: 12,
+    category: 'Gastronomía',
+    isFree: true,
+    ticketInfo: 'Entrada gratuita. Organiza la Asociación de Cerveceros de Berisso con el apoyo de la Municipalidad de Berisso.',
+    mainImage: '/images/cerveza.jpg',
+    gallery: [
+      '/images/cerveza.jpg',
+      '/images/cerveza-lujan.jpg'
+    ],
+    summary: 'Viernes 11 desde las 17:30, sábado 12 desde las 16:00 y domingo 13 desde las 14:00 en el Parque Cívico (av. Montevideo y calle 10). Más de 18 productores cerveceros artesanales con opciones sin alcohol y sin TACC, patio gastronómico y una grilla musical de tres noches con entrada gratuita.',
+    highlightParagraph: 'Más de 18 productores cerveceros artesanales de Berisso con opciones sin alcohol y sin TACC, acompañados por tres jornadas de recitales en el Parque Cívico con Mario Luis, Los Charros, Etiqueta Negra, La Cumparsita y más.',
+    fullDescription: 'Viernes 11, a las 17:30; sábado 12, a las 16:00; y domingo 13, a las 14:00, en el Parque Cívico, av. Montevideo y calle 10, Berisso. Con la participación de más de 18 productores cerveceros artesanales que incluyen opciones sin alcohol y sin TACC. Espectáculos musicales con la presentación, el viernes, de Consagrado a Marte, Ezequiel Pradas, Nico Martinez & Fede Macchi, Etiqueta Negra y Maxi Solis. El sábado estarán Tocho y Los Carroñeros, Voltage, Los Charros, E La KossA, Mario Luís, Los Chicos de La Rosa y DJ Bory. El domingo estarán Los Leños, Monos en Bolas, Liverbird, Bloco Xamba, Cinco Monos y Un Gaba, Oxica Las Karras, La Cumparsita y Genes Aboris. Organiza la Asociación de Cerveceros de Berisso con el apoyo de la Municipalidad de Berisso. Entrada gratuita.',
+    activities: [
+      { time: 'Viernes 11 - 17:30 hs', title: 'Apertura Cerveceros Artesanales y Noche 1', description: 'Recitales de Consagrado a Marte, Ezequiel Pradas, Nico Martinez & Fede Macchi, Etiqueta Negra y Maxi Solis.' },
+      { time: 'Sábado 12 - 16:00 hs', title: 'Noche 2 en el Parque Cívico', description: 'Shows de Tocho y Los Carroñeros, Voltage, Los Charros, E La KossA, Mario Luís, Los Chicos de La Rosa y DJ Bory.' },
+      { time: 'Domingo 13 - 14:00 hs', title: 'Gran Cierre Cervecero y Musical', description: 'Presentaciones de Los Leños, Monos en Bolas, Liverbird, Bloco Xamba, Cinco Monos y Un Gaba, Oxica Las Karras, La Cumparsita y Genes Aboris.' }
+    ],
+    contact: {
+      phone: '+54 221 4645569',
+      email: 'turismo@berisso.gob.ar',
+      website: 'https://berisso.gob.ar',
+      instagram: '@cervecerosdeberisso',
+      facebook: 'MunicipalidadDeBerisso'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-provincial-del-lechon-morea-9-de-julio',
+    name: '17º Fiesta Provincial Del Lechón',
+    municipality: '9 de Julio',
+    locality: 'Morea (9 de Julio)',
+    region: 'Pampa Húmeda y Tradición',
+    address: 'Predio de la Fiesta en Morea, Partido de 9 de Julio, Buenos Aires',
+    coordinates: {
+      lat: -35.5819,
+      lng: -60.5314
+    },
+    datesText: '11 al 13 de diciembre',
+    startDate: '2026-12-11',
+    endDate: '2026-12-13',
+    schedule: 'En distintos horarios, en Morea',
+    duration: '3 jornadas gastronómicas y tradicionalistas (11 al 13 de diciembre)',
+    month: 12,
+    category: 'Gastronomía',
+    isFree: true,
+    ticketInfo: 'Entrada libre al predio de festejos. Organiza la Sociedad de Fomento de Morea junto con la Municipalidad de Nueve de Julio.',
+    mainImage: '/images/lechon-morea.jpg',
+    gallery: [
+      '/images/lechon-morea.jpg'
+    ],
+    summary: 'En distintos horarios en Morea, partido de 9 de Julio. Venta de porciones de lechón asado y platos típicos elaborados artesanalmente, espectáculos artísticos y bailes, desfile cívico tradicionalista, paseo comercial y artesanal y patio gastronómico.',
+    highlightParagraph: 'Tradicional encuentro en la localidad de Morea con porciones de lechón asado y platos típicos artesanales, desfile cívico tradicionalista, paseo comercial y un escenario lleno de música y baile.',
+    fullDescription: 'En distintos horarios, en Morea, Partido de 9 de Julio. Se lleva adelante con distintas propuestas siendo la principal la venta de porciones de lechón asado y platos típicos elaborados artesanalmente. También se realizan presentaciones de espectáculos artísticos y bailes, desfile cívico tradicionalista, paseo comercial y artesanal y patio gastronómico. En el escenario participarán: Hada, Pino El Bandido, Cumbia Moderna, Camino al Sur, Saúl El Matador, Hagamos Lío, El Logo Germán y Los chicos. Organiza la Sociedad de Fomento de Morea en conjunto con la Municipalidad de Nueve de Julio.',
+    activities: [
+      { time: 'Durante las tres jornadas', title: 'Venta de Lechón Asado y Patio Gastronómico', description: 'Porciones de lechón al asador, platos típicos artesanales y paseo comercial y artesanal en Morea.' },
+      { time: 'Jornada Central', title: 'Desfile Cívico Tradicionalista', description: 'Pasada de instituciones locales y agrupaciones criollas.' },
+      { time: 'Escenario Mayor', title: 'Espectáculos Artísticos y Baile Popular', description: 'Actuación de Hada, Pino El Bandido, Cumbia Moderna, Camino al Sur, Saúl El Matador, Hagamos Lío, El Logo Germán y Los chicos.' }
+    ],
+    contact: {
+      phone: '+54 2317 610000',
+      email: 'turismo@nuevedejulio.gov.ar',
+      website: 'https://nuevedejulio.gob.ar',
+      instagram: '@muninuevedejulio',
+      facebook: 'MunicipalidadDeNueveDeJulio'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-nacional-del-durazno-mercedes',
+    name: '51º Fiesta Nacional del Durazno',
+    municipality: 'Mercedes',
+    locality: 'Mercedes',
+    region: 'Pampa Húmeda y Tradición',
+    address: 'Complejo Cultural La Trocha, Mercedes, Buenos Aires',
+    coordinates: {
+      lat: -34.6515,
+      lng: -59.4307
+    },
+    datesText: '11 al 13 de diciembre',
+    startDate: '2026-12-11',
+    endDate: '2026-12-13',
+    schedule: 'Desde las 18:00, en el Complejo Cultural La Trocha',
+    duration: '3 jornadas productivas y musicales (11 al 13 de diciembre)',
+    month: 12,
+    category: 'Producción Local',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza la Municipalidad de Mercedes.',
+    mainImage: '/images/durazno-mercedes.jpg',
+    gallery: [
+      '/images/durazno-mercedes.jpg'
+    ],
+    summary: 'Desde las 18:00 en el Complejo Cultural La Trocha. Productores locales exhiben sus cosechas con premiación del Productor Campeón y concurso del Dulce del Año, patio cervecero y gastronómico, artesanías y shows de Grupo Red, Santi Cairo, Oscar Rossello y más.',
+    highlightParagraph: 'En el Complejo Cultural La Trocha de Mercedes: exhibición de cosechas de productores locales, premiación del Productor Campeón, Concurso del Dulce del Año, patio cervecero y grandes recitales con Grupo Red, Santi Cairo y Oscar Rossello.',
+    fullDescription: 'Desde las 18:00, en el Complejo Cultural La Trocha, Mercedes. Con la participación de productores locales que exhiben la calidad de sus cosechas. Premiación del Productor Campeón y concurso del Dulce del Año, patio cervecero y gastronómico, puestos de artesanías y espectáculos en vivo con el Grupo Red, Santi Cairo, LC Cumbia, DJ Elías, Oscar Rossello, Nación Whipala, Semilla Agreste y Nuestra Señora de las Mercedes. Organiza la Municipalidad de Mercedes.',
+    activities: [
+      { time: '18:00 hs', title: 'Exposición de Productores, Artesanías y Patio Cervecero', description: 'Muestra de cosechas locales de duraznos, stands artesanales y patio gastronómico en La Trocha.' },
+      { time: 'Certámenes Oficiales', title: 'Premiación del Productor Campeón y Concurso del Dulce del Año', description: 'Reconocimiento a la producción frutícola y elaboración artesanal mercedina.' },
+      { time: 'Escenario Mayor', title: 'Espectáculos Musicales en Vivo', description: 'Shows de Grupo Red, Santi Cairo, LC Cumbia, DJ Elías, Oscar Rossello, Nación Whipala, Semilla Agreste y Nuestra Señora de las Mercedes.' }
+    ],
+    contact: {
+      phone: '+54 2324 421080',
+      email: 'turismo@mercedes.gob.ar',
+      website: 'https://mercedes.gob.ar',
+      instagram: '@turismomercedes',
+      facebook: 'TurismoMercedesBA'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'festival-pan-dulce-de-oro-moron',
+    name: '2º Festival del Pan Dulce de Oro',
+    municipality: 'Morón',
+    locality: 'Morón',
+    region: 'Gran Buenos Aires y Capital',
+    address: 'Plaza San Martín, Morón, Buenos Aires',
+    coordinates: {
+      lat: -34.6534,
+      lng: -58.6198
+    },
+    datesText: '12 y 13 de diciembre',
+    startDate: '2026-12-12',
+    endDate: '2026-12-13',
+    schedule: 'Desde las 16:00, en la plaza San Martín de Morón',
+    duration: '2 tardes gastronómicas y familiares (12 y 13 de diciembre)',
+    month: 12,
+    category: 'Gastronomía',
+    isFree: true,
+    ticketInfo: 'Entrada gratuita. Organiza el Centro de Industriales Panaderos del Oeste con el acompañamiento de la Municipalidad de Morón.',
+    mainImage: '/images/pan-dulce-moron.jpg',
+    gallery: [
+      '/images/pan-dulce-moron.jpg'
+    ],
+    summary: 'Desde las 16:00 en la Plaza San Martín de Morón. Participación de panaderos artesanales de la región, espectáculos en vivo, gastronomía, importantes sorteos y la gran elección del mejor pan dulce de la región. Entrada gratuita.',
+    highlightParagraph: 'En la Plaza San Martín de Morón junto a maestros panaderos del Oeste: feria gastronómica, espectáculos artísticos, importantes sorteos y el certamen que premia al Mejor Pan Dulce de la región.',
+    fullDescription: 'Desde las 16:00, en la plaza San Martín de Morón. Con la participación de panaderos de la región, espectáculos, gastronomía y la elección del mejor pan dulce de la región. Importantes sorteos. Organiza el Centro de Industriales Panaderos del Oeste con el acompañamiento de la Municipalidad de Morón. Entrada gratuita.',
+    activities: [
+      { time: '16:00 hs', title: 'Apertura de Stands Panaderos y Feria Gastronómica', description: 'Exhibición y venta de pan dulce artesanal junto a propuestas culinarias en Plaza San Martín.' },
+      { time: 'Tarde', title: 'Elección del Mejor Pan Dulce de la Región', description: 'Evaluación del jurado y premiación del Pan Dulce de Oro.' },
+      { time: 'Cierre', title: 'Espectáculos e Importantes Sorteos', description: 'Shows en vivo y sorteos entre el público asistente.' }
+    ],
+    contact: {
+      phone: '+54 11 44897777',
+      email: 'cultura@moron.gob.ar',
+      website: 'https://moron.gob.ar',
+      instagram: '@municipiodemoron',
+      facebook: 'MunicipioDeMoron'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'autos-clasicos-autodromo-pigue-saavedra',
+    name: 'Autos Clásicos',
+    municipality: 'Saavedra',
+    locality: 'Pigüé (Saavedra)',
+    region: 'Sierras y Lagunas',
+    address: 'Autódromo Ciudad de Pigüé, Partido de Saavedra, Buenos Aires',
+    coordinates: {
+      lat: -37.6247,
+      lng: -62.4264
+    },
+    datesText: '12 y 13 de diciembre',
+    startDate: '2026-12-12',
+    endDate: '2026-12-13',
+    schedule: 'A las 12:00 en el autódromo de Pigüé',
+    duration: '2 jornadas fierreras (12 y 13 de diciembre)',
+    month: 12,
+    category: 'Cultura Popular',
+    isFree: true,
+    ticketInfo: 'Organizan Auto Club y Autos Clásicos de Pigüé junto con la Municipalidad de Saavedra.',
+    mainImage: '/images/autos-clasicos-pigue.jpg',
+    gallery: [
+      '/images/autos-clasicos-pigue.jpg'
+    ],
+    summary: 'A las 12:00 en el autódromo de Pigüé, partido de Saavedra. Vueltas de autos clásicos en la pista, vehículos históricos de Turismo Carretera, pista de trompos, exhibición estática de vehículos y muestra fotográfica.',
+    highlightParagraph: 'Fin de semana a puro motor en el Autódromo de Pigüé con vueltas de autos clásicos en pista, máquinas históricas de Turismo Carretera, pista de trompos, exhibición de vehículos y muestra de fotos.',
+    fullDescription: 'A las 12:00 en el autódromo de Pigüé, partido de Saavedra. Vueltas de clásicos en la pista, autos de turismo carretera y pista de trompos. Exhibición de vehículos y muestra de fotos. Organizan Auto Club y Autos Clásicos de Pigüé junto con la Municipalidad de Saavedra.',
+    activities: [
+      { time: '12:00 hs', title: 'Apertura de Exhibición de Vehículos y Muestra de Fotos', description: 'Exposición de automóviles clásicos de colección y piezas históricas del automovilismo.' },
+      { time: 'Tarde en Pista', title: 'Vueltas de Clásicos y Autos de Turismo Carretera', description: 'Salidas a pista con vehículos clásicos y ejemplares del Turismo Carretera.' },
+      { time: 'Sector Especial', title: 'Pista de Trompos', description: 'Demostraciones de destreza conductiva para el disfrute del público.' }
+    ],
+    contact: {
+      phone: '+54 2923 476278',
+      email: 'turismo@saavedra.gob.ar',
+      website: 'https://saavedra.gob.ar',
+      instagram: '@turismosaavedrapigue',
+      facebook: 'MunicipalidadDeSaavedra'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'festival-la-costa-vuela-2026-santa-teresita',
+    name: 'Festival La Costa Vuela 2026',
+    municipality: 'La Costa',
+    locality: 'Santa Teresita (La Costa)',
+    region: 'Costa Atlántica',
+    address: 'Aeroclub Santa Teresita, Ruta 11 Km 325, Santa Teresita, Partido de La Costa, Buenos Aires',
+    coordinates: {
+      lat: -36.5444,
+      lng: -56.7167
+    },
+    datesText: '12 y 13 de diciembre',
+    startDate: '2026-12-12',
+    endDate: '2026-12-13',
+    schedule: 'De 12:00 a 20:00, Aeroclub Santa Teresita (Ruta 11, km 325)',
+    duration: '2 jornadas aeronáuticas y familiares (12 y 13 de diciembre)',
+    month: 12,
+    category: 'Turismo',
+    isFree: true,
+    ticketInfo: 'Organiza el Aeroclub Santa Teresita con el acompañamiento del Municipio de La Costa.',
+    mainImage: '/images/la-costa-vuela.jpg',
+    gallery: [
+      '/images/la-costa-vuela.jpg'
+    ],
+    summary: 'De 12:00 a 20:00 en el Aeroclub Santa Teresita (Ruta 11, km 325). Acrobacias aéreas, globos aerostáticos, paracaidismo, vuelos de bautismo, exhibición de autos clásicos, gastronomía y actividades infantiles para disfrutar en familia.',
+    highlightParagraph: 'Espectacular encuentro aéreo en el Aeroclub Santa Teresita: acrobacias aéreas, globos aerostáticos, saltos de paracaidismo, vuelos de bautismo, autos clásicos en tierra, patio gastronómico y juegos infantiles.',
+    fullDescription: 'De 12:00 a 20:00, Aeroclub Santa Teresita (Ruta 11, km 325). Acrobacias aéreas, globos aerostáticos, paracaidismo, vuelos de bautismo y una exhibición de autos clásicos. Gastronomía y actividades infantiles. Organiza el Aeroclub Santa Teresita con el acompañamiento del Municipio de La Costa.',
+    activities: [
+      { time: '12:00 a 20:00 hs', title: 'Acrobacias Aéreas, Paracaidismo y Globos Aerostáticos', description: 'Exhibiciones aéreas continuas en el cielo costero y vuelos de bautismo desde el Aeroclub Santa Teresita.' },
+      { time: 'En Tierra', title: 'Exhibición de Autos Clásicos, Gastronomía y Juegos Infantiles', description: 'Exposición automovilística, stands gastronómicos y propuestas recreativas para niños y familias.' }
+    ],
+    contact: {
+      phone: '+54 2246 420805',
+      email: 'turismo@lacosta.gob.ar',
+      website: 'https://lacosta.gob.ar',
+      instagram: '@aeroclubsantateresita',
+      facebook: 'TurismoLaCosta'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-nacional-del-pan-dulce-avellaneda',
+    name: 'Fiesta Nacional del Pan Dulce Avellaneda',
+    municipality: 'Avellaneda',
+    locality: 'Avellaneda',
+    region: 'Gran Buenos Aires y Capital',
+    address: 'Parque La Estación, calle Güemes 700, Avellaneda, Buenos Aires',
+    coordinates: {
+      lat: -34.6619,
+      lng: -58.3647
+    },
+    datesText: '12 y 13 de diciembre',
+    startDate: '2026-12-12',
+    endDate: '2026-12-13',
+    schedule: 'Desde las 12:00, en el Parque La Estación, calle Güemes 700',
+    duration: '2 jornadas festivas (Navidad en Avellaneda hasta el 23 de diciembre)',
+    month: 12,
+    category: 'Gastronomía',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza la Municipalidad de Avellaneda.',
+    mainImage: '/images/pan-dulce-avellaneda.jpg',
+    gallery: [
+      '/images/pan-dulce-avellaneda.jpg'
+    ],
+    summary: 'Desde las 12:00 en Parque La Estación (Güemes 700). Más de 80 expositores compiten por el Mejor Pan Dulce con shows de Candu Dominguez, G Sony y Los Agueros. Además, hasta el 23 de diciembre se realiza "Navidad en Avellaneda" con Paseo de las Luces y rincón navideño.',
+    highlightParagraph: 'Más de 80 panaderías, pastelerías y emprendedores compitiendo por el Mejor Pan Dulce en Parque La Estación, recitales de Candu Dominguez, G Sony y Los Agueros, y el Paseo de las Luces de Navidad en Avellaneda.',
+    fullDescription: 'Desde las 12:00, en el Parque La Estación, calle Güemes 700, Avellaneda. Con la participación de panaderías, pastelerías y emprendedores que elaboran pan dulce artesanal, y más de 80 expositores compitiendo por la elección del Mejor Pan Dulce, con importantes premios para los ganadores. Espectáculos musicales con Candu Dominguez, G Sony, Los Agueros y artistas invitados. Además, hasta el 23 de diciembre se realiza la “Navidad en Avellaneda” con un Paseo de las luces con esculturas iluminadas, un rincón navideño donde sacarse fotos y actividades donde los más chicos podrán dejar su carta a Papá Noel y armar su propio adorno. Organiza la Municipalidad de Avellaneda.',
+    activities: [
+      { time: '12:00 hs', title: 'Feria de +80 Expositores y Certamen del Mejor Pan Dulce', description: 'Panaderías, pastelerías y emprendedores artesanales exhibiendo sus elaboraciones y compitiendo por importantes premios.' },
+      { time: 'Escenario Mayor', title: 'Espectáculos Musicales en Vivo', description: 'Recitales de Candu Dominguez, G Sony, Los Agueros y artistas invitados.' },
+      { time: 'Hasta el 23 de diciembre', title: 'Navidad en Avellaneda y Paseo de las Luces', description: 'Esculturas iluminadas, rincón navideño para fotos, cartas a Papá Noel y taller infantil de adornos.' }
+    ],
+    contact: {
+      phone: '+54 11 52277000',
+      email: 'cultura@mda.gob.ar',
+      website: 'https://mda.gob.ar',
+      instagram: '@muniavellaneda',
+      facebook: 'MunicipalidadDeAvellaneda'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-del-cordero-deshuesado-las-flores',
+    name: '12º Fiesta del Cordero Deshuesado',
+    municipality: 'Las Flores',
+    locality: 'Paraje Rosas (Las Flores)',
+    region: 'Pampa Húmeda y Tradición',
+    address: 'Paraje Rosas, Partido de Las Flores, Buenos Aires',
+    coordinates: {
+      lat: -35.9525,
+      lng: -58.9589
+    },
+    datesText: '13 de diciembre',
+    startDate: '2026-12-13',
+    endDate: '2026-12-13',
+    schedule: 'A partir de las 11:00, en el paraje Rosas (en caso de lluvia pasa al 20 de diciembre)',
+    duration: '1 jornada rural y gastronómica (Domingo 13 de diciembre)',
+    month: 12,
+    category: 'Gastronomía',
+    isFree: false,
+    ticketInfo: 'Valor de la tarjeta: $40.000 para adultos y $15.000 para menores de 12 años (concurrir con cubiertos completos). Organiza CEPT Nº 37 con la Municipalidad de Las Flores.',
+    mainImage: '/images/cordero.jpg',
+    gallery: [
+      '/images/cordero.jpg',
+      '/images/asado.png'
+    ],
+    summary: 'A partir de las 11:00 en el paraje Rosas, Las Flores. Almuerzo de campo con cordero deshuesado asado como plato principal, sobremesa folclórica, paseo de emprendimientos y baile de cierre. Tarjeta: $40.000 adultos / $15.000 menores de 12 años.',
+    highlightParagraph: 'Clásico almuerzo de campo en el paraje Rosas (Las Flores) organizado por el CEPT Nº 37: cordero deshuesado asado, sobremesa folclórica, paseo de emprendedores y baile popular de cierre.',
+    fullDescription: 'A partir de las 11:00, en el paraje Rosas, Partido de Las Flores. Almuerzo de campo con el cordero asado como plato principal, sobremesa folclórica, paseo de emprendimientos y baile de cierre. Valor de la tarjeta: $40.000 para adultos, y $15.000 para menores de 12 años. Concurrir con cubiertos completos. En caso de lluvia, la fiesta se realizará el domingo 20 de diciembre. Organiza el CEPT n°37 con el acompañamiento de la Municipalidad de Las Flores.',
+    activities: [
+      { time: '11:00 hs', title: 'Recepción y Paseo de Emprendimientos Rurales', description: 'Bienvenida en el paraje Rosas y recorrida por stands de emprendedores locales.' },
+      { time: '12:30 hs', title: 'Gran Almuerzo de Campo: Cordero Deshuesado Asado', description: 'Servicio del plato principal tradicional en un ambiente campestre (concurrir con cubiertos completos).' },
+      { time: '15:00 hs', title: 'Sobremesa Folclórica y Baile de Cierre', description: 'Música criolla en vivo y gran cierre bailable comunitario.' }
+    ],
+    contact: {
+      phone: '+54 2244 452202',
+      email: 'turismo@lasflores.gob.ar',
+      website: 'https://lasflores.gob.ar',
+      instagram: '@turismolasflores',
+      facebook: 'TurismoLasFlores'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-del-pan-dulce-suipacha',
+    name: '3º Fiesta del Pan Dulce',
+    municipality: 'Suipacha',
+    locality: 'Suipacha',
+    region: 'Pampa Húmeda y Tradición',
+    address: 'Plaza Balcarce y Salón Principal Municipal, Suipacha, Buenos Aires',
+    coordinates: {
+      lat: -34.7703,
+      lng: -59.6881
+    },
+    datesText: '13 de diciembre',
+    startDate: '2026-12-13',
+    endDate: '2026-12-13',
+    schedule: 'Desde el mediodía, en la plaza Balcarce',
+    duration: 'Fin de semana festivo y navideño (cierre central domingo 13 de diciembre)',
+    month: 12,
+    category: 'Gastronomía',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organizan Centro de Educación Agraria Nº 24 y Feriantes de Suipacha con apoyo municipal y provincial.',
+    mainImage: '/images/pan-dulce-suipacha.jpg',
+    gallery: [
+      '/images/pan-dulce-suipacha.jpg'
+    ],
+    summary: 'Desde el mediodía en Plaza Balcarce. Concurso del Pan Dulce (Amateur, Profesional y Sin Gluten), degustaciones, Paseo del Pan Dulce, Feria Navideña, masterclasses de pan dulce sin gluten y salado, visita de Papá Noel y gran programación artística.',
+    highlightParagraph: 'En Plaza Balcarce de Suipacha: Concurso del Pan Dulce en categorías Amateur, Profesional y Sin Gluten, masterclasses en vivo, Feria Navideña, visita de Papá Noel, tango con La Milonga y cierre musical con Los Amman y La Cuarta Nota.',
+    fullDescription: 'Desde el mediodía, en la plaza Balcarce, Suipacha. Concurso del Pan Dulce en el Salón Principal de la Municipalidad que premia a las mejores elaboraciones artesanales en las categorías Amateur, Profesional y Sin Gluten; degustaciones, Paseo del Pan Dulce, Feria Navideña y masterclass con Cintia Grams (receta del pan dulce sin gluten) y Haydee Ledesma (elaboración del pan dulce salado). El sábado por la tarde habrá espectáculos con Flor de Ceibo y Brotes de Tradición, Male Bate y Juan; por la noche visita de Papá Noel y cierre con la agrupación de tango La Milonga. El domingo abre con Tiziana Guaris, continúa con Biggy y Simón (cuentacuentos y teatro) y cierra con Mery Rood, Grupo de Danzas del Club Comercio, Los Amman, Agrupación Belén y La Cuarta Nota. Organizan el Centro de Educación Agraria N.º 24 y Feriantes de Suipacha con el apoyo de la Municipalidad de Suipacha y el Gobierno de la Provincia de Buenos Aires.',
+    activities: [
+      { time: 'Desde el mediodía', title: 'Paseo del Pan Dulce, Feria Navideña y Concurso Oficial', description: 'Certamen en el Salón Municipal (Amateur, Profesional y Sin Gluten), degustaciones y masterclasses de Cintia Grams y Haydee Ledesma.' },
+      { time: 'Sábado Tarde/Noche', title: 'Folklore, Papá Noel y Tango con La Milonga', description: 'Shows de Flor de Ceibo y Brotes de Tradición, Male Bate y Juan, visita de Papá Noel y cierre tanguero.' },
+      { time: 'Domingo - Desde 12:00 hs', title: 'Música, Cuentacuentos y Gran Cierre', description: 'Tiziana Guaris, teatro de Biggy y Simón, Mery Rood, Danzas del Club Comercio, Los Amman, Agrupación Belén y La Cuarta Nota.' }
+    ],
+    contact: {
+      phone: '+54 2324 480015',
+      email: 'turismo@suipacha.gob.ar',
+      website: 'https://suipacha.gob.ar',
+      instagram: '@munisuipacha',
+      facebook: 'MunicipalidadDeSuipacha'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-del-mate-simbolo-amistad-achupallas-alberti',
+    name: 'Fiesta del Mate y símbolo de la amistad',
+    municipality: 'Alberti',
+    locality: 'Achupallas (Alberti)',
+    region: 'Pampa Húmeda y Tradición',
+    address: 'Localidad de Achupallas, Partido de Alberti, Buenos Aires',
+    coordinates: {
+      lat: -35.1264,
+      lng: -60.1656
+    },
+    datesText: '13 de diciembre',
+    startDate: '2026-12-13',
+    endDate: '2026-12-13',
+    schedule: 'A partir de las 11:00, en la localidad de Achupallas',
+    duration: '1 jornada criolla y comunitaria (Domingo 13 de diciembre)',
+    month: 12,
+    category: 'Tradición',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organizan EP Nº 17, JIRIMM Nº 403, la Delegación Achupallas y la Municipalidad de Alberti.',
+    mainImage: '/images/fiesta del mate.jpg',
+    gallery: [
+      '/images/fiesta del mate.jpg',
+      '/images/mate-reposera.jpg'
+    ],
+    summary: 'A partir de las 11:00 en Achupallas, partido de Alberti. Desfile criollo e institucional, paseos de artesanías y emprendimientos, gastronomía y números musicales con Los Reyes del Cuarteto, Germán Alejandro y el ballet Luna Gaucha.',
+    highlightParagraph: 'Encuentro comunitario en Achupallas alrededor del mate y las tradiciones bonaerenses: desfile criollo e institucional, feria de artesanos y emprendedores, gastronomía y shows de Los Reyes del Cuarteto, Germán Alejandro y ballet Luna Gaucha.',
+    fullDescription: 'A partir de las 11:00, en la localidad de Achupallas, Partido de Alberti. Desfile criollo e institucional, paseos de artesanías y emprendimientos, gastronomía y números musicales con Los Reyes del Cuarteto, Germán Alejandro y ballet Luna Gaucha. Organizan EP Nº 17, JIRIMM Nº 403, la Delegación Achupallas y la Municipalidad de Alberti.',
+    activities: [
+      { time: '11:00 hs', title: 'Desfile Criollo e Institucional en Achupallas', description: 'Apertura oficial con instituciones educativas, delegaciones y agrupaciones gauchas.' },
+      { time: 'Mediodía y Tarde', title: 'Paseo de Artesanías, Emprendimientos y Gastronomía', description: 'Ronda de mates, feria regional y propuestas gastronómicas comunitarias.' },
+      { time: 'Escenario Mayor', title: 'Espectáculos de Danza y Música en Vivo', description: 'Actuación del ballet Luna Gaucha, Germán Alejandro y cierre bailable con Los Reyes del Cuarteto.' }
+    ],
+    contact: {
+      phone: '+54 2346 470022',
+      email: 'turismo@alberti.gov.ar',
+      website: 'https://alberti.gob.ar',
+      instagram: '@munialberti',
+      facebook: 'MunicipalidadDeAlberti'
+    },
+    isMustSee: true,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
     id: 'omelette-gigante-aniversario-pigue-saavedra',
     name: '27º Fiesta de la Omelette Gigante y 142º Aniversario de Pigüé',
     municipality: 'Saavedra',
@@ -43,7 +475,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-del-queso-tandil-diciembre',
@@ -86,7 +518,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'festival-raices-provincianas-2026-escobar',
@@ -129,7 +561,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-cerveza-inauguracion-temporada-monte-hermoso',
@@ -171,7 +603,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-regional-historia-carne-bahia-blanca',
@@ -215,7 +647,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-nacional-pastel-gouin-carmen-de-areco',
@@ -259,7 +691,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'concurso-corvina-mayor-peso-tres-arroyos',
@@ -303,7 +735,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-regional-cordero-asador-pilero-pila',
@@ -346,7 +778,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: true,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'aniversario-la-plata-festival-jazz',

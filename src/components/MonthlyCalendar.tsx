@@ -6,8 +6,8 @@ import { Festival } from '../types';
 
 export const MonthlyCalendar: React.FC = () => {
   const { festivals, setSelectedFestival } = useFestivals();
-  // Default to November (Month 11) where recent previous weeks' festivals reside
-  const [selectedMonth, setSelectedMonth] = useState<number>(11);
+  // Default to December (Month 12) where current and recent previous weeks' festivals reside
+  const [selectedMonth, setSelectedMonth] = useState<number>(12);
   const [selectedDay, setSelectedDay] = useState<number | null>(null);
 
   // Filter festivals for this month
