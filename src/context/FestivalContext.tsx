@@ -65,6 +65,12 @@ export const FestivalProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
   useEffect(() => {
     try {
+      for (let i = localStorage.length - 1; i >= 0; i--) {
+        const key = localStorage.key(i);
+        if (key && key.startsWith('fiestas_buenos_aires_v') && key !== STORAGE_KEY) {
+          localStorage.removeItem(key);
+        }
+      }
       localStorage.setItem(STORAGE_KEY, JSON.stringify(festivals));
     } catch (e) {
       console.error('Error saving festivals to localStorage', e);
