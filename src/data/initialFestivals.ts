@@ -2,6 +2,221 @@ import { Festival } from '../types';
 
 export const INITIAL_FESTIVALS: Festival[] = [
   {
+    id: 'fiesta-nacional-sol-y-familia-san-bernardo',
+    name: '42º Fiesta Nacional del Sol y la Familia',
+    municipality: 'La Costa',
+    locality: 'San Bernardo (La Costa)',
+    region: 'Costa Atlántica',
+    address: 'Plaza de la Familia, San Bernardo, Partido de La Costa, Buenos Aires',
+    coordinates: {
+      lat: -36.6869,
+      lng: -56.6797
+    },
+    datesText: '18 al 20 de diciembre',
+    startDate: '2026-12-18',
+    endDate: '2026-12-20',
+    schedule: 'En diferentes horarios, en la Plaza de la Familia (Viernes y Sábado shows 21:00 hs; Domingo Misa 12:00 hs y shows 21:00 hs)',
+    duration: '3 jornadas de apertura de temporada (18 al 20 de diciembre)',
+    month: 12,
+    category: 'Cultura Popular',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita (se reciben alimentos no perecederos para los comedores Volvió la Luz y Los Pastorcitos). Organiza la Municipalidad del Partido de La Costa junto a la Comisión Permanente de Festejos.',
+    mainImage: '/images/sol-y-familia.jpg',
+    gallery: [
+      '/images/sol-y-familia.jpg'
+    ],
+    summary: 'En el marco de la apertura de la temporada de verano en San Bernardo, Plaza de la Familia. Tres noches con Ballet Internacional de La Costa, patio gastronómico, artesanías, sorteo de tres motos 0 km (una por noche) y recitales de Los Super Ratones, El Símbolo y más.',
+    highlightParagraph: 'Celebración tradicional en la Plaza de la Familia de San Bernardo por la apertura de la temporada de verano: desfile cívico institucional, misa y bendición de las aguas, coronación de soberanas, sorteo de tres motos 0 km y shows de Los Super Ratones y El Símbolo.',
+    fullDescription: 'En diferentes horarios, en la Plaza de la Familia de San Bernardo, en el marco de la apertura de la temporada de verano. El viernes, a las 21:00, espectáculos con El Grito del Gato, Mambo Méndez y Los Super Ratones. El sábado, a las 18:00, desfile cívico institucional y, a las 21:00, música con Clave Nochera, Sombras Nada Más y Coronación de las nuevas soberanas. El domingo, a las 12:00, Misa y bendición de las aguas en av. Costanera y av. San Bernardo; a las 21:00, espectáculos con Danzas Fomento San Bernardo, Toby Suárez “El Menor”, Grupo La Corte, Operación Rosa Rosa y El Símbolo. Además, durante las tres noches habrá presentación del Ballet Internacional de La Costa, patio gastronómico, paseo de artesanías y sorteo de tres motos 0 km (una por noche). Se reciben alimentos no perecederos para los comedores Volvió la Luz y Los Pastorcitos. Organiza la Municipalidad del Partido de La Costa, la Comisión Permanente de Festejos, entidades y comercios locales.',
+    activities: [
+      { time: 'Viernes 18 - 21:00 hs', title: 'Noche Inaugural y Recitales', description: 'Shows en vivo de El Grito del Gato, Mambo Méndez y Los Super Ratones, más Ballet Internacional y primer sorteo de moto 0 km.' },
+      { time: 'Sábado 19 - 18:00 y 21:00 hs', title: 'Desfile Cívico Institucional y Coronación', description: 'Desfile por la tarde y desde las 21:00 hs Clave Nochera, Sombras Nada Más y coronación de las nuevas soberanas.' },
+      { time: 'Domingo 20 - 12:00 y 21:00 hs', title: 'Misa, Bendición de las Aguas y Gran Cierre', description: 'A las 12:00 en av. Costanera y av. San Bernardo; desde las 21:00 Danzas Fomento San Bernardo, Toby Suárez “El Menor”, Grupo La Corte, Operación Rosa Rosa y El Símbolo.' }
+    ],
+    contact: {
+      phone: '+54 2246 420805',
+      email: 'turismo@lacosta.gob.ar',
+      website: 'https://lacosta.gob.ar',
+      instagram: '@turismolacosta',
+      facebook: 'TurismoLaCosta'
+    },
+    isMustSee: false,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-provincial-cordero-serrano-saavedra',
+    name: '2º Fiesta Provincial del Cordero Serrano - 6º Fiesta Regional',
+    municipality: 'Saavedra',
+    locality: 'Saavedra',
+    region: 'Sierras y Lagunas',
+    address: 'Parque Municipal Los Álamos, Saavedra, Buenos Aires',
+    coordinates: {
+      lat: -37.7564,
+      lng: -62.3564
+    },
+    datesText: '20 de diciembre',
+    startDate: '2026-12-20',
+    endDate: '2026-12-20',
+    schedule: 'Desde las 10:00, en el Parque Municipal Los Álamos',
+    duration: '1 jornada serrana, gastronómica y tradicional (Domingo 20 de diciembre)',
+    month: 12,
+    category: 'Gastronomía',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza la Comisión de Fomento de Saavedra y la Municipalidad de Saavedra.',
+    mainImage: '/images/cordero.jpg',
+    gallery: [
+      '/images/cordero.jpg'
+    ],
+    summary: 'Desde las 10:00 en el Parque Municipal Los Álamos, en el marco del aniversario de Saavedra. Degustación de cordero serrano al asador, desfile de instituciones, gastronomía con productos regionales, paseo de artesanías y espectáculos folclóricos.',
+    highlightParagraph: 'Festejo del aniversario de Saavedra en el Parque Municipal Los Álamos con degustación de cordero serrano, desfile de instituciones, paseo de artesanías regionales y música folclórica en vivo.',
+    fullDescription: 'Desde las 10:00, en el Parque Municipal Los Álamos, en el marco del aniversario de Saavedra. Degustación de cordero serrano, desfile de instituciones, gastronomía con productos regionales, paseo de artesanías con expositores de toda la región y espectáculos folclóricos. Organiza la Comisión de Fomento de Saavedra y la Municipalidad de Saavedra.',
+    activities: [
+      { time: '10:00 hs', title: 'Apertura en Parque Municipal Los Álamos y Desfile de Instituciones', description: 'Acto por el aniversario de Saavedra y pasada de entidades locales.' },
+      { time: 'Mediodía', title: 'Degustación de Cordero Serrano y Gastronomía Regional', description: 'Asadores criollos, puestos culinarios con productos serranos y paseo de artesanos de toda la región.' },
+      { time: 'Tarde', title: 'Espectáculos Folclóricos', description: 'Números musicales y danza tradicional al aire libre.' }
+    ],
+    contact: {
+      phone: '+54 2923 476278',
+      email: 'turismo@saavedra.gob.ar',
+      website: 'https://saavedra.gob.ar',
+      instagram: '@turismosaavedrapigue',
+      facebook: 'MunicipalidadDeSaavedra'
+    },
+    isMustSee: false,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-provincial-automovilismo-arrecifes',
+    name: '17º Fiesta Provincial del Automovilismo',
+    municipality: 'Arrecifes',
+    locality: 'Arrecifes',
+    region: 'Pampa Húmeda y Tradición',
+    address: 'Circuito Costanero del Arrecifes Automóvil Club y distintos sectores de Arrecifes, Buenos Aires',
+    coordinates: {
+      lat: -34.0631,
+      lng: -60.1047
+    },
+    datesText: '18 al 20 de diciembre',
+    startDate: '2026-12-18',
+    endDate: '2026-12-20',
+    schedule: 'Desde la mañana, en el Circuito Costanero del Arrecifes Automóvil Club y en distintos sectores de la ciudad',
+    duration: '3 jornadas fierreras y culturales (18 al 20 de diciembre)',
+    month: 12,
+    category: 'Deporte',
+    isFree: true,
+    ticketInfo: 'Entrada libre. Organiza la Municipalidad de Arrecifes y el Arrecifes Automóvil Club Asociación Civil.',
+    mainImage: '/images/automovilismo-arrecifes.jpg',
+    gallery: [
+      '/images/automovilismo-arrecifes.jpg'
+    ],
+    summary: 'Desde la mañana en el Circuito Costanero del Arrecifes Automóvil Club y distintos puntos de la ciudad. Pilotos locales, provinciales y nacionales, exhibición de karting con invitados e influencers, caravana de autos deportivos, charlas, patio de comidas y shows.',
+    highlightParagraph: 'La Cuna de Campeones celebra su 17º Fiesta Provincial del Automovilismo: exhibición de karting en el Circuito Costanero con pilotos nacionales e influencers, caravana de autos deportivos por la ciudad, charlas, artesanos y números artísticos.',
+    fullDescription: 'Desde la mañana, en el Circuito Costanero del Arrecifes Automóvil Club y en distintos sectores de la ciudad. Participan pilotos locales, provinciales y nacionales; exhibición de karting en el Circuito Costanero con pilotos arrecifeños, invitados nacionales e influencers, y la caravana de autos deportivos que recorre diferentes arterias de Arrecifes. Además, charlas, conferencias, demostraciones en pista, artesanos y artesanas, microemprendedores, patio de comidas y números artísticos. Organiza la Municipalidad de Arrecifes y el Arrecifes Automóvil Club Asociación Civil.',
+    activities: [
+      { time: 'Desde la mañana', title: 'Exhibición de Karting y Demostraciones en Pista', description: 'Actividad en el Circuito Costanero con pilotos arrecifeños, referentes nacionales e influencers.' },
+      { time: 'Recorrido Urbano', title: 'Caravana de Autos Deportivos y Conferencias', description: 'Pasada por distintas arterias de Arrecifes, charlas y encuentros con pilotos locales, provinciales y nacionales.' },
+      { time: 'Predio Ferial', title: 'Feria de Artesanos, Patio de Comidas y Shows Artísticos', description: 'Microemprendedores, propuestas gastronómicas y espectáculos en vivo.' }
+    ],
+    contact: {
+      phone: '+54 2478 452000',
+      email: 'cultura@arrecifes.gob.ar',
+      website: 'https://arrecifes.gob.ar',
+      instagram: '@municipalidaddearrecifes',
+      facebook: 'MunicipalidadDeArrecifes'
+    },
+    isMustSee: false,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'fiesta-del-vallimanca-san-enrique-25-de-mayo',
+    name: '3º Fiesta del Vallimanca',
+    municipality: '25 de Mayo',
+    locality: 'San Enrique (25 de Mayo)',
+    region: 'Pampa Húmeda y Tradición',
+    address: 'Predio Municipal Beto Gravanago, San Enrique, Partido de 25 de Mayo, Buenos Aires',
+    coordinates: {
+      lat: -35.7583,
+      lng: -60.3414
+    },
+    datesText: '19 de diciembre',
+    startDate: '2026-12-19',
+    endDate: '2026-12-19',
+    schedule: 'Desde las 18:00, en el predio Municipal Beto Gravanago (San Enrique)',
+    duration: '1 jornada criolla a beneficio (Sábado 19 de diciembre)',
+    month: 12,
+    category: 'Tradición',
+    isFree: false,
+    ticketInfo: 'Entrada: $20.000 (inscripción prueba de riendas: $30.000, coordina Hermanos Rambau 2345-516167). A total beneficio de la Unidad Sanitaria San Enrique.',
+    mainImage: '/images/fiesta-vallimanca.jpg',
+    gallery: [
+      '/images/fiesta-vallimanca.jpg'
+    ],
+    summary: 'Desde las 18:00 en el predio Municipal Beto Gravanago de San Enrique, 25 de Mayo. Izamiento del Pabellón Nacional, prueba de riendas y jineteada en categoría Bastos con Encimera con 40 reservados. A total beneficio de la Unidad Sanitaria San Enrique.',
+    highlightParagraph: 'Encuentro tradicionalista solidario en San Enrique (25 de Mayo): prueba de riendas de 6 tambores, jineteada en Bastos con Encimera con 40 reservados en contrapunto y recaudación total a beneficio de la Unidad Sanitaria local.',
+    fullDescription: 'Desde las 18:00, en el predio Municipal Beto Gravanago, en la localidad de San Enrique, Partido de 25 de Mayo. Izamiento del Pabellón Nacional y apertura de la fiesta, prueba de riendas 6 tambores a 8 mts (Inscripción: $30.000; coordinan Hermanos Rambau: 2345-516167). Jineteada en categoría Bastos con Encimera con 40 reservados en contrapunto, y 2 caballos y 2 jinetes por tropilleros. Entrada $20.000, a total beneficio de la Unidad Sanitaria San Enrique. Organiza la cooperadora de la Unidad Sanitaria con el auspicio de la Municipalidad de 25 de Mayo.',
+    activities: [
+      { time: '18:00 hs', title: 'Izamiento del Pabellón Nacional y Apertura', description: 'Acto inaugural en el predio Municipal Beto Gravanago de San Enrique.' },
+      { time: 'Destreza Criolla', title: 'Prueba de Riendas (6 tambores a 8 mts)', description: 'Inscripción $30.000. Coordinan Hermanos Rambau (tel. 2345-516167).' },
+      { time: 'Ruedo Mayor', title: 'Jineteada Bastos con Encimera', description: '40 reservados en contrapunto con 2 caballos y 2 jinetes por tropillero. A total beneficio de la Unidad Sanitaria San Enrique.' }
+    ],
+    contact: {
+      phone: '+54 2345 516167',
+      email: 'turismo@25demayo.gob.ar',
+      website: 'https://25demayo.gob.ar',
+      instagram: '@muni25demayo',
+      facebook: 'MunicipalidadDe25DeMayo'
+    },
+    isMustSee: false,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'festival-cultura-china-bahia-blanca',
+    name: '8º Festival de Cultura China',
+    municipality: 'Bahía Blanca',
+    locality: 'Bahía Blanca',
+    region: 'Sierras y Lagunas',
+    address: 'Parque de Mayo, Bahía Blanca, Buenos Aires',
+    coordinates: {
+      lat: -38.6989,
+      lng: -62.2694
+    },
+    datesText: '20 de diciembre',
+    startDate: '2026-12-20',
+    endDate: '2026-12-20',
+    schedule: 'De 17:00 a 21:00, en el Parque de Mayo',
+    duration: '1 tarde cultural y familiar (Domingo 20 de diciembre)',
+    month: 12,
+    category: 'Cultura Popular',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza el Instituto Longli Wushu y la Cámara de Comerciantes Chinos de Bahía Blanca con apoyo municipal.',
+    mainImage: '/images/cultura-china.jpg',
+    gallery: [
+      '/images/cultura-china.jpg'
+    ],
+    summary: 'De 17:00 a 21:00 en el Parque de Mayo de Bahía Blanca. Desfile de Leones y Dragón Chino, exhibiciones de Wushu y Taiji, vestimenta tradicional y cultura Han, caligrafía china, música, gastronomía y feria de emprendimientos.',
+    highlightParagraph: 'En el Parque de Mayo de Bahía Blanca: vibrante desfile de Leones y Dragón Chino, exhibiciones de Wushu y Taiji, muestras de cultura Han, caligrafía tradicional, música, gastronomía oriental y feria de emprendedores.',
+    fullDescription: 'De 17:00 a 21:00, en el Parque de Mayo de Bahía Blanca. Desfile de Leones y Dragón Chino, exhibiciones de Wushu y Taiji, muestras de vestimenta tradicional y cultura Han, caligrafía china, música, gastronomía y feria de emprendimientos. Organiza el Instituto Longli Wushu y la Cámara de Comerciantes Chinos de Bahía Blanca, con el apoyo de la Municipalidad de Bahía Blanca.',
+    activities: [
+      { time: '17:00 hs', title: 'Desfile de Leones y Dragón Chino', description: 'Recorrido ceremonial tradicional por los senderos del Parque de Mayo.' },
+      { time: 'Exhibiciones', title: 'Wushu, Taiji y Cultura Han', description: 'Demostraciones marciales del Instituto Longli Wushu, vestimenta tradicional y taller/muestra de caligrafía china.' },
+      { time: '17:00 a 21:00 hs', title: 'Música, Gastronomía y Feria de Emprendimientos', description: 'Platos típicos, música tradicional y puestos de emprendedores locales.' }
+    ],
+    contact: {
+      phone: '+54 291 4594000',
+      email: 'turismo@bahiablanca.gob.ar',
+      website: 'https://bahiablanca.gob.ar',
+      instagram: '@municipiobahiablanca',
+      facebook: 'MunicipioBahiaBlanca'
+    },
+    isMustSee: false,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
     id: 'fiesta-de-la-cerveza-2026-berisso',
     name: '12º Fiesta de la Cerveza 2026',
     municipality: 'Berisso',
@@ -43,7 +258,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-provincial-del-lechon-morea-9-de-julio',
@@ -86,7 +301,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-nacional-del-durazno-mercedes',
@@ -129,7 +344,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'festival-pan-dulce-de-oro-moron',
@@ -215,7 +430,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'festival-la-costa-vuela-2026-santa-teresita',
@@ -257,7 +472,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-nacional-del-pan-dulce-avellaneda',
@@ -300,7 +515,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-del-cordero-deshuesado-las-flores',
@@ -343,7 +558,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-del-pan-dulce-suipacha',
@@ -386,7 +601,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-del-mate-simbolo-amistad-achupallas-alberti',
@@ -430,7 +645,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'omelette-gigante-aniversario-pigue-saavedra',

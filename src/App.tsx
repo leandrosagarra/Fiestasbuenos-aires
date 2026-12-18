@@ -90,7 +90,7 @@ const MainContent: React.FC = () => {
                     <Calendar className="w-5 h-5" />
                   </div>
                   <p className="text-xs sm:text-sm text-stone-700">
-                    <strong className="font-semibold text-stone-900">¿Buscás las fiestas de semanas anteriores?</strong> Las celebraciones previas (Omelette Gigante de Pigüé, 8º Fiesta del Queso en Tandil, Raíces Provincianas en Garín, Fiesta de la Cerveza en Monte Hermoso, Historia de la Carne en Bahía Blanca, Fiesta del Pastel en Gouin, Concurso a la Corvina en Claromecó, Cordero al Asador en Pila, etc.) siguen disponibles en el calendario mensual.
+                    <strong className="font-semibold text-stone-900">¿Buscás las fiestas de semanas anteriores?</strong> Las celebraciones previas (Fiesta de la Cerveza en Berisso, Fiesta del Lechón en Morea, Fiesta Nacional del Durazno en Mercedes, Festival La Costa Vuela, Fiesta Nacional del Pan Dulce, Cordero Deshuesado en Las Flores, Omelette Gigante de Pigüé, Fiesta del Queso en Tandil, etc.) siguen disponibles en el calendario mensual.
                   </p>
                 </div>
                 <button

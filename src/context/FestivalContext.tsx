@@ -24,7 +24,7 @@ interface FestivalContextType {
   setActiveView: (view: 'home' | 'calendar' | 'map' | 'admin') => void;
 }
 
-const STORAGE_KEY = 'fiestas_buenos_aires_v28';
+const STORAGE_KEY = 'fiestas_buenos_aires_v29';
 
 const defaultFilters: FestivalFilterState = {
   searchQuery: '',
@@ -46,7 +46,7 @@ export const FestivalProvider: React.FC<{ children: React.ReactNode }> = ({ chil
         if (
           Array.isArray(parsed) &&
           parsed.length > 0 &&
-          parsed[0]?.id === 'fiesta-de-la-cerveza-2026-berisso'
+          parsed[0]?.id === 'fiesta-nacional-sol-y-familia-san-bernardo'
         ) {
           return parsed;
         }
