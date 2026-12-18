@@ -21,9 +21,9 @@ export const INITIAL_FESTIVALS: Festival[] = [
     category: 'Cultura Popular',
     isFree: true,
     ticketInfo: 'Entrada libre y gratuita (se reciben alimentos no perecederos para los comedores Volvió la Luz y Los Pastorcitos). Organiza la Municipalidad del Partido de La Costa junto a la Comisión Permanente de Festejos.',
-    mainImage: '/images/sol-y-familia.jpg',
+    mainImage: '/assets/aistudio/fiesta_del_sol_9b98ab91.jpg',
     gallery: [
-      '/images/sol-y-familia.jpg'
+      '/assets/aistudio/fiesta_del_sol_9b98ab91.jpg'
     ],
     summary: 'En el marco de la apertura de la temporada de verano en San Bernardo, Plaza de la Familia. Tres noches con Ballet Internacional de La Costa, patio gastronómico, artesanías, sorteo de tres motos 0 km (una por noche) y recitales de Los Super Ratones, El Símbolo y más.',
     highlightParagraph: 'Celebración tradicional en la Plaza de la Familia de San Bernardo por la apertura de la temporada de verano: desfile cívico institucional, misa y bendición de las aguas, coronación de soberanas, sorteo de tres motos 0 km y shows de Los Super Ratones y El Símbolo.',
@@ -64,9 +64,9 @@ export const INITIAL_FESTIVALS: Festival[] = [
     category: 'Gastronomía',
     isFree: true,
     ticketInfo: 'Entrada libre y gratuita. Organiza la Comisión de Fomento de Saavedra y la Municipalidad de Saavedra.',
-    mainImage: '/images/cordero.jpg',
+    mainImage: '/assets/aistudio/cordero_6f07303c.jpg',
     gallery: [
-      '/images/cordero.jpg'
+      '/assets/aistudio/cordero_6f07303c.jpg'
     ],
     summary: 'Desde las 10:00 en el Parque Municipal Los Álamos, en el marco del aniversario de Saavedra. Degustación de cordero serrano al asador, desfile de instituciones, gastronomía con productos regionales, paseo de artesanías y espectáculos folclóricos.',
     highlightParagraph: 'Festejo del aniversario de Saavedra en el Parque Municipal Los Álamos con degustación de cordero serrano, desfile de instituciones, paseo de artesanías regionales y música folclórica en vivo.',
@@ -131,6 +131,49 @@ export const INITIAL_FESTIVALS: Festival[] = [
     isFeatured: true
   },
   {
+    id: 'festival-cultura-china-bahia-blanca',
+    name: '8º Festival de Cultura China',
+    municipality: 'Bahía Blanca',
+    locality: 'Bahía Blanca',
+    region: 'Sierras y Lagunas',
+    address: 'Parque de Mayo, Bahía Blanca, Buenos Aires',
+    coordinates: {
+      lat: -38.6989,
+      lng: -62.2694
+    },
+    datesText: '20 de diciembre',
+    startDate: '2026-12-20',
+    endDate: '2026-12-20',
+    schedule: 'De 17:00 a 21:00, en el Parque de Mayo',
+    duration: '1 tarde cultural y familiar (Domingo 20 de diciembre)',
+    month: 12,
+    category: 'Cultura Popular',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza el Instituto Longli Wushu y la Cámara de Comerciantes Chinos de Bahía Blanca con apoyo municipal.',
+    mainImage: '/assets/aistudio/china_ec0a1daa.jpg',
+    gallery: [
+      '/assets/aistudio/china_ec0a1daa.jpg'
+    ],
+    summary: 'De 17:00 a 21:00 en el Parque de Mayo de Bahía Blanca. Desfile de Leones y Dragón Chino, exhibiciones de Wushu y Taiji, vestimenta tradicional y cultura Han, caligrafía china, música, gastronomía y feria de emprendimientos.',
+    highlightParagraph: 'En el Parque de Mayo de Bahía Blanca: vibrante desfile de Leones y Dragón Chino, exhibiciones de Wushu y Taiji, muestras de cultura Han, caligrafía tradicional, música, gastronomía oriental y feria de emprendedores.',
+    fullDescription: 'De 17:00 a 21:00, en el Parque de Mayo de Bahía Blanca. Desfile de Leones y Dragón Chino, exhibiciones de Wushu y Taiji, muestras de vestimenta tradicional y cultura Han, caligrafía china, música, gastronomía y feria de emprendimientos. Organiza el Instituto Longli Wushu y la Cámara de Comerciantes Chinos de Bahía Blanca, con el apoyo de la Municipalidad de Bahía Blanca.',
+    activities: [
+      { time: '17:00 hs', title: 'Desfile de Leones y Dragón Chino', description: 'Recorrido ceremonial tradicional por los senderos del Parque de Mayo.' },
+      { time: 'Exhibiciones', title: 'Wushu, Taiji y Cultura Han', description: 'Demostraciones marciales del Instituto Longli Wushu, vestimenta tradicional y taller/muestra de caligrafía china.' },
+      { time: '17:00 a 21:00 hs', title: 'Música, Gastronomía y Feria de Emprendimientos', description: 'Platos típicos, música tradicional y puestos de emprendedores locales.' }
+    ],
+    contact: {
+      phone: '+54 291 4594000',
+      email: 'turismo@bahiablanca.gob.ar',
+      website: 'https://bahiablanca.gob.ar',
+      instagram: '@municipiobahiablanca',
+      facebook: 'MunicipioBahiaBlanca'
+    },
+    isMustSee: false,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
     id: 'fiesta-del-vallimanca-san-enrique-25-de-mayo',
     name: '3º Fiesta del Vallimanca',
     municipality: '25 de Mayo',
@@ -168,49 +211,6 @@ export const INITIAL_FESTIVALS: Festival[] = [
       website: 'https://25demayo.gob.ar',
       instagram: '@muni25demayo',
       facebook: 'MunicipalidadDe25DeMayo'
-    },
-    isMustSee: false,
-    isUpcoming: true,
-    isFeatured: true
-  },
-  {
-    id: 'festival-cultura-china-bahia-blanca',
-    name: '8º Festival de Cultura China',
-    municipality: 'Bahía Blanca',
-    locality: 'Bahía Blanca',
-    region: 'Sierras y Lagunas',
-    address: 'Parque de Mayo, Bahía Blanca, Buenos Aires',
-    coordinates: {
-      lat: -38.6989,
-      lng: -62.2694
-    },
-    datesText: '20 de diciembre',
-    startDate: '2026-12-20',
-    endDate: '2026-12-20',
-    schedule: 'De 17:00 a 21:00, en el Parque de Mayo',
-    duration: '1 tarde cultural y familiar (Domingo 20 de diciembre)',
-    month: 12,
-    category: 'Cultura Popular',
-    isFree: true,
-    ticketInfo: 'Entrada libre y gratuita. Organiza el Instituto Longli Wushu y la Cámara de Comerciantes Chinos de Bahía Blanca con apoyo municipal.',
-    mainImage: '/images/cultura-china.jpg',
-    gallery: [
-      '/images/cultura-china.jpg'
-    ],
-    summary: 'De 17:00 a 21:00 en el Parque de Mayo de Bahía Blanca. Desfile de Leones y Dragón Chino, exhibiciones de Wushu y Taiji, vestimenta tradicional y cultura Han, caligrafía china, música, gastronomía y feria de emprendimientos.',
-    highlightParagraph: 'En el Parque de Mayo de Bahía Blanca: vibrante desfile de Leones y Dragón Chino, exhibiciones de Wushu y Taiji, muestras de cultura Han, caligrafía tradicional, música, gastronomía oriental y feria de emprendedores.',
-    fullDescription: 'De 17:00 a 21:00, en el Parque de Mayo de Bahía Blanca. Desfile de Leones y Dragón Chino, exhibiciones de Wushu y Taiji, muestras de vestimenta tradicional y cultura Han, caligrafía china, música, gastronomía y feria de emprendimientos. Organiza el Instituto Longli Wushu y la Cámara de Comerciantes Chinos de Bahía Blanca, con el apoyo de la Municipalidad de Bahía Blanca.',
-    activities: [
-      { time: '17:00 hs', title: 'Desfile de Leones y Dragón Chino', description: 'Recorrido ceremonial tradicional por los senderos del Parque de Mayo.' },
-      { time: 'Exhibiciones', title: 'Wushu, Taiji y Cultura Han', description: 'Demostraciones marciales del Instituto Longli Wushu, vestimenta tradicional y taller/muestra de caligrafía china.' },
-      { time: '17:00 a 21:00 hs', title: 'Música, Gastronomía y Feria de Emprendimientos', description: 'Platos típicos, música tradicional y puestos de emprendedores locales.' }
-    ],
-    contact: {
-      phone: '+54 291 4594000',
-      email: 'turismo@bahiablanca.gob.ar',
-      website: 'https://bahiablanca.gob.ar',
-      instagram: '@municipiobahiablanca',
-      facebook: 'MunicipioBahiaBlanca'
     },
     isMustSee: false,
     isUpcoming: true,
