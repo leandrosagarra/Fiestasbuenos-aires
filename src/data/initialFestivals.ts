@@ -2,6 +2,260 @@ import { Festival } from '../types';
 
 export const INITIAL_FESTIVALS: Festival[] = [
   {
+    id: 'bailodromo-carhue-adolfo-alsina',
+    name: '20º Bailódromo',
+    municipality: 'Adolfo Alsina',
+    locality: 'Carhué (Adolfo Alsina)',
+    region: 'Sierras y Lagunas',
+    address: 'Plaza Levalle, Carhué, Partido de Adolfo Alsina, Buenos Aires',
+    coordinates: {
+      lat: -37.1778,
+      lng: -62.7586
+    },
+    datesText: '27 de diciembre',
+    startDate: '2026-12-27',
+    endDate: '2026-12-27',
+    schedule: 'A las 21:00, en la Plaza Levalle de Carhué',
+    duration: 'Ciclo de verano durante diciembre, enero y febrero (Domingo 27 de diciembre)',
+    month: 12,
+    category: 'Música',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza la Municipalidad de Adolfo Alsina junto a Diego Mayer. Programación completa de verano: https://www.instagram.com/p/DgxhHUJm2T7/?img_index=2',
+    mainImage: '/images/bailodromo-carhue.jpg',
+    gallery: [
+      '/images/bailodromo-carhue.jpg'
+    ],
+    summary: 'A las 21:00 en la Plaza Levalle de Carhué. Música en vivo y noches de baile en la 20ª edición de este clásico de la temporada (diciembre, enero y febrero). En el último domingo del año se presenta Dani José.',
+    highlightParagraph: 'En la Plaza Levalle de Carhué se celebra la 20ª edición del Bailódromo, un clásico de verano con música en vivo y baile durante diciembre, enero y febrero. En el último domingo del año actúa Dani José.',
+    fullDescription: 'A las 21:00, en la Plaza Levalle de Carhué. Durante diciembre, enero y febrero, se podrá disfrutar de música en vivo y noches de baile en el marco de la 20ª edición de este clásico de la temporada. En el último domingo del año el espectáculo estará a cargo de Dani José. Organiza la Municipalidad de Adolfo Alsina junto a Diego Mayer. Programación completa de verano: https://www.instagram.com/p/DgxhHUJm2T7/?img_index=2',
+    activities: [
+      { time: '21:00 hs', title: 'Noche de Baile y Música en Vivo', description: 'Clásico de la temporada estival en la Plaza Levalle de Carhué.' },
+      { time: 'Último domingo del año', title: 'Show de Dani José', description: 'Espectáculo principal para despedir diciembre bailando al aire libre.' },
+      { time: 'Temporada de Verano', title: 'Edición 20º Bailódromo', description: 'Continúa durante diciembre, enero y febrero. Programación completa en el Instagram oficial.' }
+    ],
+    contact: {
+      phone: '+54 2936 430660',
+      email: 'turismo@adolfoalsina.gov.ar',
+      website: 'https://www.instagram.com/p/DgxhHUJm2T7/?img_index=2',
+      instagram: '@turismocarhue',
+      facebook: 'MunicipalidadDeAdolfoAlsina'
+    },
+    isMustSee: false,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'junin-de-fiesta-2026',
+    name: 'Junín de Fiesta',
+    municipality: 'Junín',
+    locality: 'Junín',
+    region: 'Pampa Húmeda y Tradición',
+    address: 'Roque Sáenz Peña desde av. San Martín hasta calle Lebensohn, Junín, Buenos Aires',
+    coordinates: {
+      lat: -34.5853,
+      lng: -60.9589
+    },
+    datesText: '27 de diciembre',
+    startDate: '2026-12-27',
+    endDate: '2026-12-27',
+    schedule: 'Desde las 18:30, en Roque Sáenz Peña desde av. San Martín hasta calle Lebensohn (escenario principal 21:30 hs)',
+    duration: '1 jornada aniversario y musical (Domingo 27 de diciembre)',
+    month: 12,
+    category: 'Cultura Popular',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza la Municipalidad de Junín.',
+    mainImage: '/images/junin-de-fiesta.jpg',
+    gallery: [
+      '/images/junin-de-fiesta.jpg'
+    ],
+    summary: 'Desde las 18:30 en Roque Sáenz Peña (entre av. San Martín y calle Lebensohn), en el marco del 199 aniversario de Junín. Actividades culturales y recreativas, espectáculos desde las 21:30 y gran cierre con La 2001.',
+    highlightParagraph: 'Celebración del 199º aniversario de Junín sobre calle Roque Sáenz Peña con actividades culturales y recreativas desde las 18:30, escenario principal a partir de las 21:30 y gran cierre bailable con el grupo La 2001.',
+    fullDescription: 'Desde las 18:30, en Roque Sáenz Peña desde av. San Martín hasta calle Lebensohn. En el marco del 199 aniversario de Junín. Actividades culturales y recreativas; y a partir de las 21:30, habrá espectáculos sobre el escenario principal. Cierre con el grupo La 2001. Organiza la Municipalidad de Junín.',
+    activities: [
+      { time: '18:30 hs', title: 'Actividades Culturales y Recreativas', description: 'Encuentro abierto sobre Roque Sáenz Peña desde av. San Martín hasta calle Lebensohn por el 199º aniversario de Junín.' },
+      { time: '21:30 hs', title: 'Espectáculos en el Escenario Principal', description: 'Presentaciones artísticas y música en vivo.' },
+      { time: 'Cierre', title: 'Show de La 2001', description: 'Gran cierre festivo con el grupo La 2001.' }
+    ],
+    contact: {
+      phone: '+54 236 4631600',
+      email: 'turismo@junin.gob.ar',
+      website: 'https://junin.gob.ar',
+      instagram: '@munijunin',
+      facebook: 'MunicipalidadDeJunin'
+    },
+    isMustSee: false,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'navidad-magica-tapalque',
+    name: 'Navidad Mágica',
+    municipality: 'Tapalqué',
+    locality: 'Tapalqué',
+    region: 'Pampa Húmeda y Tradición',
+    address: 'Balneario Municipal, Tapalqué, Buenos Aires',
+    coordinates: {
+      lat: -36.3608,
+      lng: -60.0231
+    },
+    datesText: '25 de diciembre',
+    startDate: '2026-12-25',
+    endDate: '2026-12-25',
+    schedule: 'Por la noche, en el Balneario Municipal',
+    duration: '1 noche navideña familiar (Viernes 25 de diciembre)',
+    month: 12,
+    category: 'Cultura Popular',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza la Municipalidad de Tapalqué.',
+    mainImage: '/images/navidad-magica-tapalque.jpg',
+    gallery: [
+      '/images/navidad-magica-tapalque.jpg'
+    ],
+    summary: 'Por la noche en el Balneario Municipal de Tapalqué. Encuentro navideño para toda la familia con actividades recreativas, música en vivo, propuestas gastronómicas y la esperada llegada de Papá Noel.',
+    highlightParagraph: 'Noche especial de Navidad en el Balneario Municipal de Tapalqué con actividades para los más chicos, música al aire libre, patio gastronómico y la llegada de Papá Noel.',
+    fullDescription: 'Por la noche, en el Balneario Municipal de Tapalqué. Encuentro navideño con actividades, música, gastronomía y la llegada de Papá Noel. Organiza la Municipalidad de Tapalqué.',
+    activities: [
+      { time: 'Por la noche', title: 'Encuentro Navideño en el Balneario Municipal', description: 'Actividades recreativas, música en vivo y propuestas gastronómicas junto al arroyo.' },
+      { time: 'Momento Especial', title: 'Llegada de Papá Noel', description: 'Encuentro y fotos para los más chicos y las familias.' }
+    ],
+    contact: {
+      phone: '+54 2283 420238',
+      email: 'turismo@tapalque.gob.ar',
+      website: 'https://tapalque.gob.ar',
+      instagram: '@munitapalque',
+      facebook: 'MunicipalidadDeTapalque'
+    },
+    isMustSee: false,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'astroturismo-estrellas-navidenas-lobos',
+    name: 'Astroturismo Estrellas Navideñas',
+    municipality: 'Lobos',
+    locality: 'Lobos',
+    region: 'Pampa Húmeda y Tradición',
+    address: 'Plaza Tucumán, Lobos, Buenos Aires',
+    coordinates: {
+      lat: -35.1867,
+      lng: -59.0964
+    },
+    datesText: '26 de diciembre',
+    startDate: '2026-12-26',
+    endDate: '2026-12-26',
+    schedule: 'A las 20:30, en la Plaza Tucumán',
+    duration: '1 noche de observación astronómica (Sábado 26 de diciembre)',
+    month: 12,
+    category: 'Turismo',
+    isFree: true,
+    ticketInfo: 'Actividad gratuita con inscripción previa en https://acortar.link/UZfqSJ. Consultas al tel. (2227) 500405.',
+    mainImage: '/images/astroturismo-lobos.jpg',
+    gallery: [
+      '/images/astroturismo-lobos.jpg'
+    ],
+    summary: 'A las 20:30 en la Plaza Tucumán de Lobos. Una noche única al año donde la Navidad y el cierre del año se encuentran con el firmamento. Actividad gratuita con inscripción previa.',
+    highlightParagraph: 'Experiencia gratuita de astroturismo en Plaza Tucumán de Lobos para observar el cielo nocturno en el marco de las fiestas de fin de año. Requiere inscripción previa.',
+    fullDescription: 'A las 20:30, en la Plaza Tucumán de Lobos. Una noche al año en donde la Navidad y el año que está a punto de comenzar se encuentran con el firmamento. Actividad gratuita con inscripción previa en: https://acortar.link/UZfqSJ. Organiza la Dirección de Turismo de la Municipalidad de Lobos. Tel: (2227) 500405.',
+    activities: [
+      { time: '20:30 hs', title: 'Observación Astronómica Estrellas Navideñas', description: 'Actividad guiada en Plaza Tucumán. Inscripción previa en https://acortar.link/UZfqSJ.' }
+    ],
+    contact: {
+      phone: '+54 2227 500405',
+      email: 'turismo@lobos.gov.ar',
+      website: 'https://acortar.link/UZfqSJ',
+      instagram: '@turismolobos',
+      facebook: 'TurismoLobos'
+    },
+    isMustSee: false,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'aniversario-labarden-general-guido',
+    name: '130º Fiesta Aniversario de Labardén',
+    municipality: 'General Guido',
+    locality: 'Labardén (General Guido)',
+    region: 'Pampa Húmeda y Tradición',
+    address: 'Calle San Martín e Iglesia Sagrado Corazón de Jesús, Labardén, Partido de General Guido, Buenos Aires',
+    coordinates: {
+      lat: -36.9358,
+      lng: -58.0558
+    },
+    datesText: '27 de diciembre',
+    startDate: '2026-12-27',
+    endDate: '2026-12-27',
+    schedule: 'A las 17:00, en diferentes espacios físicos de Labardén (Acto Oficial el martes 29 por la mañana)',
+    duration: 'Festejo central el domingo 27 de diciembre y Acto Oficial el martes 29',
+    month: 12,
+    category: 'Tradición',
+    isFree: true,
+    ticketInfo: 'Entrada libre y gratuita. Organiza la Municipalidad de General Guido.',
+    mainImage: '/images/aniversario-labarden.jpg',
+    gallery: [
+      '/images/aniversario-labarden.jpg'
+    ],
+    summary: 'Desde las 17:00 en distintos espacios de Labardén (General Guido). Tedeum en la Iglesia Sagrado Corazón de Jesús, desfile tradicionalista por calle San Martín, espectáculos en vivo y propuestas culturales, deportivas y recreativas.',
+    highlightParagraph: 'Labardén celebra su 130º aniversario con Tedeum en honor al Padre Josué Chávez Paz, desfile tradicionalista sobre calle San Martín, espectáculos en vivo y el Acto Oficial institucional el martes 29 por la mañana.',
+    fullDescription: 'A las 17:00, en diferentes espacios físicos de Labardén, partido de General Guido. Tedeum en la Iglesia Sagrado Corazón de Jesús, en donde se celebra la figura del Padre Josué Chávez Paz. A las 17:00, sobre calle San Martín, se realiza el desfile Tradicionalista y espectáculos en vivo sobre el escenario principal. Además, el martes 29, durante la mañana, se llevará a cabo el Acto Oficial con la presencia de los representantes de las distintas instituciones de la localidad. Habrá propuestas culturales, deportivas y recreativas. Organiza la Municipalidad de General Guido.',
+    activities: [
+      { time: 'Domingo 27', title: 'Tedeum en Iglesia Sagrado Corazón de Jesús', description: 'Ceremonia conmemorativa en homenaje a la figura del Padre Josué Chávez Paz.' },
+      { time: 'Domingo 27 - 17:00 hs', title: 'Desfile Tradicionalista y Escenario Principal', description: 'Desfile por calle San Martín, espectáculos en vivo y actividades culturales, deportivas y recreativas.' },
+      { time: 'Martes 29 - Mañana', title: 'Acto Oficial Institucional', description: 'Encuentro con representantes de las distintas instituciones de Labardén.' }
+    ],
+    contact: {
+      phone: '+54 2268 491008',
+      email: 'prensa@generalguido.gob.ar',
+      website: 'https://generalguido.gob.ar',
+      instagram: '@munigeneralguido',
+      facebook: 'MunicipalidadDeGeneralGuido'
+    },
+    isMustSee: false,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
+    id: 'bodyboard-necochea-quequen',
+    name: 'Bodyboard en Necochea y Quequén',
+    municipality: 'Necochea',
+    locality: 'Necochea y Quequén',
+    region: 'Costa Atlántica',
+    address: 'Escollera Sur, Quequén y Playas del Sur, Necochea, Buenos Aires',
+    coordinates: {
+      lat: -38.5831,
+      lng: -58.7031
+    },
+    datesText: '26 y 27 de diciembre',
+    startDate: '2026-12-26',
+    endDate: '2026-12-27',
+    schedule: 'Competencias el 26 y 27 de diciembre en Escollera Sur, Quequén y Playas del Sur',
+    duration: '2 jornadas deportivas (Sábado 26 y Domingo 27 de diciembre)',
+    month: 12,
+    category: 'Deporte',
+    isFree: true,
+    ticketInfo: 'Acceso libre para el público en la playa. Competencia clasificatoria rumbo al Circuito Nacional.',
+    mainImage: '/images/bodyboard-necochea.jpg',
+    gallery: [
+      '/images/bodyboard-necochea.jpg'
+    ],
+    summary: '26 y 27 de diciembre en la Escollera Sur, Quequén y Playas del Sur. Campeonato en categorías Open, Damas y Junior con deportistas locales e invitados de Mar del Plata y Villa Gesell rumbo al Circuito Nacional.',
+    highlightParagraph: 'Gran fecha costera de bodyboard en Necochea y Quequén con categorías Open, Damas y Junior, proyectando a los atletas locales hacia el Circuito Nacional junto a representantes de Mar del Plata y Villa Gesell.',
+    fullDescription: 'El campeonato tendrá competencias en la Escollera Sur, Quequén y Playas del Sur, y buscará proyectar a los deportistas locales hacia el Circuito Nacional. El campeonato contará con las categorías Open, Damas y Junior. Para la jornada inicialmente prevista se esperaba la participación de alrededor de 64 deportistas, mientras que desde la organización ya confirmaron la presencia de representantes de Mar del Plata y Villa Gesell.',
+    activities: [
+      { time: '26 y 27 de diciembre', title: 'Competencias en Escollera Sur, Quequén y Playas del Sur', description: 'Mangas clasificatorias y finales en las categorías Open, Damas y Junior.' },
+      { time: 'Participación Regional', title: 'Camino al Circuito Nacional', description: 'Reúne deportistas locales junto a representantes confirmados de Mar del Plata y Villa Gesell.' }
+    ],
+    contact: {
+      phone: '+54 2262 431153',
+      email: 'turismo@necochea.gov.ar',
+      website: 'https://necochea.tur.ar',
+      instagram: '@necocheatur',
+      facebook: 'NecocheaTurismo'
+    },
+    isMustSee: false,
+    isUpcoming: true,
+    isFeatured: true
+  },
+  {
     id: 'fiesta-nacional-sol-y-familia-san-bernardo',
     name: '42º Fiesta Nacional del Sol y la Familia',
     municipality: 'La Costa',
@@ -42,7 +296,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-provincial-cordero-serrano-saavedra',
@@ -85,7 +339,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-provincial-automovilismo-arrecifes',
@@ -128,7 +382,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'festival-cultura-china-bahia-blanca',
@@ -171,7 +425,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-del-vallimanca-san-enrique-25-de-mayo',
@@ -214,7 +468,7 @@ export const INITIAL_FESTIVALS: Festival[] = [
     },
     isMustSee: false,
     isUpcoming: true,
-    isFeatured: true
+    isFeatured: false
   },
   {
     id: 'fiesta-de-la-cerveza-2026-berisso',
